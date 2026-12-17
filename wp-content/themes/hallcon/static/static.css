@@ -1,0 +1,39 @@
+/* ===== Additions for the static version of hall-con.com ===== */
+
+/* Montserrat, self-hosted (replaces Google Fonts) */
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/montserrat/montserrat-latin-600-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 600; font-display: swap; src: url("../assets/fonts/montserrat/montserrat-latin-ext-600-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/montserrat/montserrat-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Montserrat"; font-style: normal; font-weight: 700; font-display: swap; src: url("../assets/fonts/montserrat/montserrat-latin-ext-700-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+/* WPML "legacy dropdown" language switcher (the plugin's own CSS is gone) */
+.wpml-ls-legacy-dropdown { width: 15.5em; max-width: 100%; }
+.wpml-ls-legacy-dropdown > ul { position: relative; padding: 0; margin: 0 !important; list-style-type: none; }
+.wpml-ls-legacy-dropdown .wpml-ls-item { padding: 0; margin: 0; list-style-type: none; }
+.wpml-ls-legacy-dropdown a { display: block; text-decoration: none; color: #444; border: 1px solid #cdcdcd; background-color: #fff; padding: 5px 10px; line-height: 1; }
+.wpml-ls-legacy-dropdown a span { vertical-align: middle; }
+.wpml-ls-legacy-dropdown a.wpml-ls-item-toggle { position: relative; padding-right: calc(10px + 1.4em); }
+.wpml-ls-legacy-dropdown a.wpml-ls-item-toggle::after { content: ""; vertical-align: middle; display: inline-block; border: .35em solid transparent; border-top: .5em solid; position: absolute; right: 10px; top: calc(50% - .175em); }
+.wpml-ls-legacy-dropdown .wpml-ls-sub-menu { visibility: hidden; position: absolute; top: 100%; right: 0; left: 0; border-top: 1px solid #cdcdcd; padding: 0; margin: 0; list-style-type: none; z-index: 101; }
+.wpml-ls-legacy-dropdown .wpml-ls-sub-menu a { border-width: 0 1px 1px 1px; }
+.wpml-ls-legacy-dropdown .wpml-ls-current-language:hover .wpml-ls-sub-menu,
+.wpml-ls-legacy-dropdown .wpml-ls-current-language:focus-within .wpml-ls-sub-menu,
+.wpml-ls-legacy-dropdown .wpml-ls-current-language.hc-open .wpml-ls-sub-menu { visibility: visible; }
+
+/* Maps (replaces the ACF OpenStreetMap plugin) */
+.hc-map { width: 100%; min-height: 300px; z-index: 1; }
+.hc-map .leaflet-popup-content a { color: inherit; text-decoration: underline; }
+
+/* Contact form (replaces WPForms) */
+.hc-form .wpforms-field-container { display: flex; flex-wrap: wrap; justify-content: space-between; }
+.hc-form .wpforms-field { padding: 10px 0; clear: both; width: 100%; }
+@media (min-width: 768px) {
+  .hc-form .wpforms-field.wpforms-one-third { width: calc((100% - 40px) / 3); clear: none; }
+}
+.hc-form input[type=text], .hc-form input[type=email], .hc-form select, .hc-form textarea { width: 100%; max-width: 100%; }
+.hc-form button[disabled] { opacity: .6; cursor: wait; }
+.hc-form .hc-form-msg { margin-top: 1rem; font-weight: bold; }
+.hc-form .hc-form-err { color: #b00020; }
+.hc-form ul { list-style: none; padding-left: 0; margin: 0; }
+.hc-form ul li::before, .hc-form ul li::marker { content: none; }
+.hc-form input[type=checkbox] { margin-right: .5em; }

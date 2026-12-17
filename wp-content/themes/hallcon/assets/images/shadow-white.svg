@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.454" height="333.926" viewBox="0 0 351.454 333.926">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.535" y1="0.355" x2="0.031" y2="0.307" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.071"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path id="Tracé_158" data-name="Tracé 158" d="M0,333.926V0H351.454Z" fill="url(#linear-gradient)"/>
+</svg>

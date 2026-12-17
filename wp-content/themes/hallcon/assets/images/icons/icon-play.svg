@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60" viewBox="0 0 60 60">
+  <g id="Groupe_300" data-name="Groupe 300" transform="translate(-723 -3043)">
+    <circle id="Ellipse_15" data-name="Ellipse 15" cx="30" cy="30" r="30" transform="translate(723 3043)" fill="#fff" opacity="0.3"/>
+    <g id="Groupe_295" data-name="Groupe 295" transform="translate(723 3043)">
+      <path id="Polygone_2" data-name="Polygone 2" d="M10.5,0,21,19H0Z" transform="translate(41 20) rotate(90)" fill="#fff"/>
+      <g id="Ellipse_14" data-name="Ellipse 14" transform="translate(0 0)" fill="none" stroke="#fff" stroke-width="3">
+        <circle cx="30" cy="30" r="30" stroke="none"/>
+        <circle cx="30" cy="30" r="28.5" fill="none"/>
+      </g>
+    </g>
+  </g>
+</svg>
