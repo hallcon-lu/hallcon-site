@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | Construction de halls sur mesure | HALLCON</title>
+  <meta name="description" content="HALLCON projette, planifie et construit des halls sur mesure en bois, en acier ou en béton au Luxembourg, en Belgique et en Allemagne : un seul partenaire, de l’idée au hall terminé.">
+  <link rel="alternate" hreflang="de" href="https://hall-con.com/uber-uns/">
+  <link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/a-propos/">
+  <link rel="alternate" hreflang="x-default" href="https://hall-con.com/uber-uns/">
+  <meta property="og:title" content="À propos | Construction de halls sur mesure | HALLCON">
+  <meta property="og:description" content="HALLCON projette, planifie et construit des halls sur mesure en bois, en acier ou en béton au Luxembourg, en Belgique et en Allemagne : un seul partenaire, de l’idée au hall terminé.">
+  <meta property="og:image" content="https://hall-con.com/assets/hero/hallcon-hero.jpg">
+  <link rel="canonical" href="https://hall-con.com/fr/a-propos/">
+
+  <style>
+    :root {
+      --green: #279a2f;
+      --green-dark: #1f7d26;
+      --grey: #4c4c4c;
+      --ink: #161816;
+      --text: #555a55;
+      --light: #f3f5f2;
+      --line: #e2e6e1;
+      --wrap: min(1240px, 90%);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: var(--wrap); margin: 0 auto; }
+
+    /* =========================================================
+       EN-TÊTE — transparent sur la vidéo, blanc au défilement
+    ========================================================= */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 50;
+      padding: 18px 0;
+      transition: background .35s ease, padding .35s ease, box-shadow .35s ease;
+    }
+    .site-header .wrap {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      padding: 12px 18px 12px 22px;
+      border-radius: 10px;
+      background: rgba(22, 24, 22, .38);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      transition: background .35s ease;
+    }
+    .site-header.is-solid { padding: 0; background: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.08); }
+    .site-header.is-solid .wrap { background: transparent; backdrop-filter: none; border-radius: 0; }
+
+    .logo { flex-shrink: 0; position: relative; width: 124px; height: 50px; }
+    .logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .3s ease; }
+    .logo .logo-dark { opacity: 0; }
+    .is-solid .logo .logo-light { opacity: 0; }
+    .is-solid .logo .logo-dark { opacity: 1; }
+
+    .main-nav { margin-left: auto; }
+    .main-nav ul { display: flex; gap: 30px; list-style: none; }
+    .main-nav a { color: #fff; font-size: 15px; font-weight: 600; transition: color .25s ease; }
+    .main-nav a:hover { color: #7fd786; }
+    .is-solid .main-nav a { color: var(--ink); }
+    .is-solid .main-nav a:hover { color: var(--green); }
+
+    .lang { display: flex; gap: 4px; }
+    .lang a, .lang span {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 30px; border-radius: 6px;
+      font-size: 12px; font-weight: 700; color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
+    }
+    .lang span { background: var(--green); border-color: var(--green); }
+    .is-solid .lang a { color: var(--ink); border-color: var(--line); }
+
+    .header-cta {
+      display: inline-flex; align-items: center; padding: 12px 20px; border-radius: 6px;
+      background: #fff; color: var(--ink); font-size: 14px; font-weight: 700;
+      transition: background .25s ease, color .25s ease;
+    }
+    .header-cta:hover { background: var(--green); color: #fff; }
+    .is-solid .header-cta { background: var(--green); color: #fff; }
+    .is-solid .header-cta:hover { background: var(--green-dark); }
+
+    .burger { display: none; margin-left: auto; width: 44px; height: 44px; border: 0; border-radius: 6px; background: rgba(255,255,255,.14); cursor: pointer; }
+    .burger span, .burger span::before, .burger span::after { display: block; width: 20px; height: 2px; margin: 0 auto; background: #fff; position: relative; transition: transform .3s ease, background .3s ease; }
+    .burger span::before, .burger span::after { content: ""; position: absolute; left: 0; }
+    .burger span::before { top: -6px; }
+    .burger span::after { top: 6px; }
+    .is-solid .burger { background: var(--light); }
+    .is-solid .burger span, .is-solid .burger span::before, .is-solid .burger span::after { background: var(--ink); }
+
+    /* =========================================================
+       VIDÉO PLEIN ÉCRAN
+    ========================================================= */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      overflow: hidden;
+      background: #1b1d1b url("/assets/hero/hallcon-hero.jpg") center / cover no-repeat;
+    }
+    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero::after {
+      content: ""; position: absolute; inset: 0;
+      background:
+        linear-gradient(90deg, rgba(10,12,10,.55) 0%, rgba(10,12,10,.15) 55%, rgba(10,12,10,.35) 100%),
+        linear-gradient(180deg, rgba(10,12,10,.5) 0%, rgba(10,12,10,.2) 30%, rgba(10,12,10,.35) 55%, rgba(10,12,10,.85) 100%);
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 60px; align-items: end;
+      padding: 0 0 90px;
+    }
+    .hero-kicker {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 22px;
+      color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase;
+      text-shadow: 0 1px 12px rgba(0,0,0,.5);
+    }
+    .hero-kicker::before { content: ""; width: 54px; height: 2px; background: #5fd068; }
+    .hero h1 {
+      font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; line-height: .98; letter-spacing: -.045em;
+    }
+    .hero h1 span { color: #8fe596; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 17px 26px; border-radius: 6px;
+      font-size: 15px; font-weight: 700;
+      transition: background .25s ease, color .25s ease, border-color .25s ease, gap .25s ease, transform .25s ease;
+    }
+    .btn::after { content: "→"; font-size: 17px; }
+    .btn:hover { gap: 14px; }
+    .btn-green { background: var(--green); color: #fff; border: 1px solid var(--green); }
+    .btn-green:hover { background: var(--green-dark); border-color: var(--green-dark); }
+    .btn-white { background: rgba(255,255,255,.08); color: #fff; border: 1px solid rgba(255,255,255,.75); backdrop-filter: blur(6px); }
+    .btn-white:hover { background: #fff; color: var(--ink); }
+
+    .hero-side p { font-size: clamp(17px, 1.45vw, 21px); line-height: 1.6; color: #fff; text-shadow: 0 1px 14px rgba(0,0,0,.55); }
+    .hero h1, .hero-checks li { text-shadow: 0 2px 20px rgba(0,0,0,.35); }
+    .hero-checks { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 26px; }
+    .hero-checks li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; }
+    .hero-checks li::before {
+      content: "✓"; display: inline-flex; align-items: center; justify-content: center;
+      width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--green);
+      font-size: 13px; font-weight: 800;
+    }
+
+    .scroll-cue {
+      position: absolute; z-index: 2; left: 50%; bottom: 22px; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,.7); font-size: 11px; letter-spacing: .25em; text-transform: uppercase;
+    }
+    .scroll-cue::after { content: ""; width: 1px; height: 34px; background: linear-gradient(#fff, transparent); animation: cue 1.8s ease-in-out infinite; }
+    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+    .video-toggle {
+      position: absolute; z-index: 3; right: 5%; bottom: 26px;
+      width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.5);
+      background: rgba(0,0,0,.25); color: #fff; font-size: 13px; cursor: pointer;
+    }
+
+    /* Apparition au défilement */
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.is-in { opacity: 1; transform: none; }
+    .hero .reveal { transition-duration: 1s; }
+    .hero .reveal:nth-child(2) { transition-delay: .15s; }
+
+    /* =========================================================
+       PROJEKTIEREN · PLANEN · BAUEN
+    ========================================================= */
+    .steps { padding: 120px 0; }
+    .section-kicker {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 18px;
+      color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase;
+    }
+    .section-kicker::before { content: ""; width: 44px; height: 2px; background: currentColor; }
+    .section-title { font-size: clamp(36px, 4.4vw, 62px); font-weight: 800; line-height: 1.02; letter-spacing: -.04em; margin-bottom: 60px; }
+    .steps-list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .step { position: relative; padding: 34px 32px 38px; background: var(--light); border-radius: 10px; overflow: hidden; }
+    .step::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 4px; background: var(--green); transform: scaleX(.18); transform-origin: left; transition: transform .5s ease; }
+    .step:hover::before { transform: scaleX(1); }
+    .step-num { display: block; margin-bottom: 40px; color: var(--green); font-size: 54px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+    .step h3 { font-size: 26px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 12px; }
+    .step p { color: var(--text); font-size: 16px; line-height: 1.7; }
+    .steps-list .step:nth-child(2) { transition-delay: .1s; }
+    .steps-list .step:nth-child(3) { transition-delay: .2s; }
+
+    /* =========================================================
+       APPEL FINAL
+    ========================================================= */
+    .cta {
+      position: relative; padding: 110px 0; color: #fff; overflow: hidden;
+      background: #1b1d1b url("/assets/hero/hallcon-hero.jpg") center / cover no-repeat;
+    }
+    .cta::before { content: ""; position: absolute; inset: 0; background: rgba(14,16,14,.82); }
+    .cta .wrap { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; }
+    .cta .section-kicker { color: #8fe596; }
+    .cta h2 { font-size: clamp(36px, 4.6vw, 64px); font-weight: 800; line-height: 1.02; letter-spacing: -.04em; margin-bottom: 14px; }
+    .cta p { color: rgba(255,255,255,.8); font-size: 18px; line-height: 1.6; }
+
+    /* =========================================================
+       PIED DE PAGE
+    ========================================================= */
+    .site-footer { padding: 40px 0; background: #111311; color: rgba(255,255,255,.6); font-size: 13px; }
+    .site-footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
+    .site-footer img { width: 110px; height: auto; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; }
+
+    /* =========================================================
+       TABLETTE ET MOBILE
+    ========================================================= */
+    @media (max-width: 1100px) {
+      .main-nav ul { gap: 20px; }
+      .main-nav a { font-size: 14px; }
+    }
+    @media (max-width: 980px) {
+      .burger { display: block; }
+      .main-nav, .header-cta { display: none; }
+      .lang { margin-left: 0; }
+      .site-header.menu-open { background: #fff; padding: 0; }
+      .site-header.menu-open .wrap { background: transparent; backdrop-filter: none; border-radius: 0; }
+      .menu-open .logo .logo-light { opacity: 0; }
+      .menu-open .logo .logo-dark { opacity: 1; }
+      .menu-open .lang a { color: var(--ink); border-color: var(--line); }
+      .menu-open .burger { background: var(--light); }
+      .menu-open .burger span { background: transparent; }
+      .menu-open .burger span::before { background: var(--ink); transform: translateY(6px) rotate(45deg); }
+      .menu-open .burger span::after { background: var(--ink); transform: translateY(-6px) rotate(-45deg); }
+      .menu-open .main-nav {
+        display: block; position: absolute; left: 0; right: 0; top: 100%;
+        background: #fff; padding: 10px 5% 26px; box-shadow: 0 16px 30px rgba(0,0,0,.12);
+      }
+      .menu-open .main-nav ul { flex-direction: column; gap: 0; }
+      .menu-open .main-nav a { display: block; padding: 15px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 17px; }
+      .menu-open .main-nav .mobile-cta { display: flex; justify-content: center; margin-top: 20px; padding: 16px; border: 0; border-radius: 6px; background: var(--green); color: #fff; }
+      .hero-inner { grid-template-columns: 1fr; gap: 26px; padding-bottom: 96px; }
+      .steps-list { grid-template-columns: 1fr; }
+    }
+    .main-nav .mobile-cta-item { display: none; }
+    @media (max-width: 980px) { .menu-open .main-nav .mobile-cta-item { display: block; } }
+
+    @media (max-width: 640px) {
+      .site-header { padding: 10px 0; }
+      .site-header .wrap { width: 94%; padding: 8px 10px 8px 14px; gap: 12px; }
+      .logo { width: 104px; height: 42px; }
+      .hero h1 { font-size: 44px; }
+      .hero-kicker { font-size: 11px; letter-spacing: .24em; margin-bottom: 16px; }
+      .hero-kicker::before { width: 34px; }
+      .hero-side p { font-size: 16px; }
+      .hero-checks { gap: 10px 18px; margin-top: 18px; }
+      .hero-checks li { font-size: 14px; }
+      .hero-buttons { margin-top: 26px; flex-direction: column; align-items: stretch; }
+      .btn { justify-content: center; }
+      .scroll-cue { display: none; }
+      .video-toggle { bottom: 16px; }
+      .steps { padding: 72px 0; }
+      .section-title { margin-bottom: 36px; }
+      .step { padding: 26px 24px 30px; }
+      .step-num { font-size: 42px; margin-bottom: 24px; }
+      .cta { padding: 72px 0; }
+      .cta .wrap { flex-direction: column; align-items: stretch; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .scroll-cue::after { animation: none; }
+    }
+
+    /* =========================================================
+       PAGE VIDÉOS
+    ========================================================= */
+    .page-head { padding: 170px 0 60px; background: var(--light); }
+    .page-head h1 { font-size: clamp(40px, 5.4vw, 76px); font-weight: 800; line-height: 1; letter-spacing: -.045em; margin-bottom: 18px; }
+    .page-head p { max-width: 680px; color: var(--text); font-size: 19px; line-height: 1.6; }
+    .videos { padding: 70px 0 110px; }
+    .video-card { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 50px; align-items: center; }
+    .video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 24px 50px rgba(0,0,0,.18); }
+    .video-frame video { width: 100%; height: 100%; object-fit: cover; }
+    .video-card h2 { font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 14px; }
+    .video-card p { color: var(--text); font-size: 16px; line-height: 1.7; margin-bottom: 26px; }
+    .video-card + .video-card { margin-top: 90px; padding-top: 90px; border-top: 1px solid rgba(0,0,0,.08); }
+    .video-card:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
+    .video-card:nth-child(even) .video-frame { order: 2; }
+    .video-meta { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+    .video-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+    .video-ref { font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--green); padding-bottom: 2px; }
+    .video-ref:hover { color: var(--green); }
+    @media (max-width: 980px) { .video-card { grid-template-columns: 1fr; gap: 26px; } .video-card:nth-child(even) { grid-template-columns: 1fr; } .video-card:nth-child(even) .video-frame { order: 0; } .video-card + .video-card { margin-top: 60px; padding-top: 60px; } }
+    @media (max-width: 640px) { .page-head { padding: 120px 0 40px; } .page-head p { font-size: 16px; } .videos { padding: 40px 0 70px; } }
+
+    /* =========================================================
+       PAGE RÉFÉRENCES
+    ========================================================= */
+    .refs { padding: 50px 0 110px; }
+    .ref-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 16px; margin-bottom: 44px; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
+    .ref-select { display: flex; flex-direction: column; gap: 7px; min-width: 200px; }
+    .ref-select span { color: var(--text); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .ref-select select {
+      height: 50px; padding: 0 44px 0 16px; border: 1px solid #cfd5ce; border-radius: 6px; background: #fff;
+      color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+      appearance: none; -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23279a2f' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 16px center;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .ref-select select:hover { border-color: var(--green); }
+    .ref-select select:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(39,154,47,.18); }
+    .ref-select select.is-set { border-color: var(--green); background-color: #eef7ee; }
+    .ref-reset { height: 50px; padding: 0 18px; border: 0; background: none; color: var(--green-dark); font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .ref-count { margin-left: auto; align-self: center; color: var(--text); font-size: 14px; }
+    .ref-empty { padding: 40px 0; color: var(--text); font-size: 17px; }
+
+    .ref-list { display: flex; flex-direction: column; gap: 28px; }
+    .ref-card { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); background: var(--light); border-radius: 10px; overflow: hidden; }
+    .ref-card[hidden] { display: none; }
+    .ref-card:nth-child(even of :not([hidden])) .ref-media { order: 2; }
+    .ref-media { position: relative; display: block; min-height: 380px; overflow: hidden; background: #dfe3de; }
+    .ref-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+    .ref-card:hover .ref-media img { transform: scale(1.04); }
+    .ref-year { position: absolute; top: 18px; left: 18px; padding: 7px 12px; border-radius: 30px; background: rgba(17,19,17,.7); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+    .ref-body { display: flex; flex-direction: column; justify-content: center; padding: 44px 46px; }
+    .ref-body h2 { margin-bottom: 12px; font-size: clamp(26px, 2.6vw, 38px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; text-transform: uppercase; }
+    .ref-place { display: flex; align-items: center; gap: 10px; margin-bottom: 26px; color: var(--text); font-size: 16px; }
+    .ref-place::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .ref-facts { display: grid; grid-template-columns: auto 1fr; gap: 10px 24px; margin-bottom: 28px; padding-top: 20px; border-top: 1px solid #d9ded8; }
+    .ref-facts dt { color: #7c837b; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding-top: 3px; }
+    .ref-facts dd { font-size: 15px; font-weight: 600; }
+    .ref-link { display: inline-flex; align-items: center; gap: 10px; color: var(--green-dark); font-size: 15px; font-weight: 700; transition: gap .25s ease; }
+    .ref-link::after { content: "→"; }
+    .ref-link:hover { gap: 14px; }
+
+    @media (max-width: 980px) {
+      .ref-card { grid-template-columns: 1fr; }
+      .ref-card .ref-media, .ref-card:nth-child(even of :not([hidden])) .ref-media { order: 0; min-height: 0; aspect-ratio: 16 / 10; }
+      .ref-body { padding: 30px 28px 34px; }
+    }
+    @media (max-width: 640px) {
+      .ref-filters { flex-direction: column; align-items: stretch; }
+      .ref-select { min-width: 0; }
+      .ref-count { margin-left: 0; }
+      .ref-body { padding: 24px 22px 28px; }
+      .ref-body h2 { font-size: 26px; }
+    }
+  </style>
+
+  <style>
+    .ab-hero { position: relative; min-height: 74vh; display: flex; align-items: flex-end; color: #fff; background: #1b1d1b url("/wp-content/uploads/2023/05/DSC06468-scaled.jpg") center / cover no-repeat; }
+    .ab-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,12,10,.55) 0%, rgba(10,12,10,.2) 40%, rgba(10,12,10,.82) 100%); }
+    .ab-hero .wrap { position: relative; padding: 160px 0 90px; }
+    .ab-hero .section-kicker { color: #8fe596; }
+    .ab-hero h1 { font-size: clamp(48px, 7.4vw, 112px); font-weight: 800; line-height: .95; letter-spacing: -.05em; margin-bottom: 22px; }
+    .ab-hero p { max-width: 620px; font-size: 20px; line-height: 1.55; color: rgba(255,255,255,.86); }
+    .ab-intro { padding: 120px 0; }
+    .ab-intro .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 80px; align-items: center; }
+    .ab-intro h2 { font-size: clamp(34px, 3.8vw, 54px); font-weight: 800; line-height: 1.04; letter-spacing: -.04em; margin-bottom: 26px; }
+    .ab-intro p { color: var(--text); font-size: 17px; line-height: 1.75; margin-bottom: 18px; }
+    .ab-intro .btn { margin-top: 12px; }
+    .ab-photo { position: relative; }
+    .ab-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; box-shadow: 0 30px 60px rgba(0,0,0,.16); }
+    .ab-photo::after { content: ""; position: absolute; left: -22px; bottom: -22px; width: 46%; height: 46%; border: 3px solid var(--green); border-radius: 12px; z-index: -1; }
+    .ab-figs { background: #111311; color: #fff; padding: 80px 0; }
+    .ab-figs ul { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
+    .ab-figs li { border-left: 3px solid var(--green); padding-left: 22px; }
+    .ab-figs strong { display: block; font-size: clamp(38px, 4.2vw, 60px); font-weight: 800; letter-spacing: -.04em; line-height: 1; margin-bottom: 10px; }
+    .ab-figs span { color: rgba(255,255,255,.7); font-size: 15px; line-height: 1.5; }
+    .ab-steps .step ul { list-style: none; margin-top: 18px; border-top: 1px solid var(--line); padding-top: 16px; }
+    .ab-steps .step li { position: relative; padding-left: 22px; color: var(--ink); font-weight: 600; font-size: 15px; line-height: 1.9; }
+    .ab-steps .step li::before { content: ""; position: absolute; left: 0; top: .8em; width: 10px; height: 2px; background: var(--green); }
+    .ab-types { padding: 0 0 120px; }
+    .ab-types-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 50px; }
+    .ab-types-head .section-title { margin-bottom: 0; }
+    .ab-link { font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--green); padding-bottom: 2px; }
+    .ab-link:hover { color: var(--green); }
+    .ab-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .ab-type { position: relative; display: block; border-radius: 10px; overflow: hidden; aspect-ratio: 3 / 4; color: #fff; text-decoration: none; }
+    .ab-type:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+    .ab-type img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+    .ab-type::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.75) 100%); }
+    .ab-type span { position: absolute; left: 22px; right: 22px; bottom: 20px; z-index: 1; font-size: 20px; font-weight: 800; letter-spacing: -.02em; line-height: 1.15; }
+    .ab-type:first-child span { font-size: 30px; }
+    .ab-type:nth-child(6), .ab-type:nth-child(7) { grid-column: span 2; aspect-ratio: 3 / 2; }
+    .ab-type:hover img { transform: scale(1.06); }
+    .ab-why { padding: 120px 0; background: var(--light); }
+    .ab-why ul { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+    .ab-why li { background: #fff; border-radius: 10px; padding: 34px 28px; }
+    .ab-why b { display: flex; align-items: center; justify-content: center; width: 46px; height: 46px; border-radius: 50%; background: var(--green); color: #fff; font-size: 20px; margin-bottom: 24px; }
+    .ab-why h3 { font-size: 21px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 10px; }
+    .ab-why p { color: var(--text); font-size: 15px; line-height: 1.7; }
+    .ab-latest { padding: 120px 0; }
+    .ab-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .ab-card { text-decoration: none; color: var(--ink); }
+    .ab-card div { border-radius: 10px; overflow: hidden; aspect-ratio: 4 / 3; margin-bottom: 18px; }
+    .ab-card img { width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+    .ab-card:hover img { transform: scale(1.05); }
+    .ab-card small { display: block; color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 6px; }
+    .ab-card strong { font-size: 24px; font-weight: 800; letter-spacing: -.02em; }
+    .ab-card:hover strong { color: var(--green); }
+    @media (max-width: 980px) {
+      .ab-intro .wrap { grid-template-columns: 1fr; gap: 50px; }
+      .ab-photo img { aspect-ratio: 4 / 3; }
+      .ab-figs ul, .ab-why ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ab-type:first-child { grid-row: auto; aspect-ratio: 4 / 3; }
+      .ab-type:nth-child(6), .ab-type:nth-child(7) { aspect-ratio: 16 / 9; }
+      .ab-cards { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .ab-hero .wrap { padding: 130px 0 70px; }
+      .ab-intro, .ab-why, .ab-latest { padding: 80px 0; }
+      .ab-types { padding-bottom: 80px; }
+      .ab-photo::after { left: -10px; bottom: -10px; }
+      .ab-figs { padding: 60px 0; }
+      .ab-figs ul { gap: 34px 20px; }
+      .ab-why ul { grid-template-columns: 1fr; }
+      .ab-type span { font-size: 17px; left: 16px; bottom: 14px; }
+      .ab-type:first-child span { font-size: 24px; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <a class="logo" href="/fr/" aria-label="HALLCON">
+        <img class="logo-light" src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON">
+        <img class="logo-dark" src="/assets/logo/hallcon-logo-header.png" alt="">
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation">
+        <ul>
+          <li><a href="/fr/references/">Références</a></li><li><a href="/fr/videos/">Vidéos</a></li><li><a href="/fr/a-propos/">À propos</a></li><li><a href="/fr/contactez-nous/">Contact</a></li>
+          <li class="mobile-cta-item"><a class="mobile-cta" href="/fr/contactez-nous/">Demander un devis</a></li>
+        </ul>
+      </nav>
+
+      <div class="lang" aria-label="Sprache / Langue">
+        <span aria-current="true">FR</span>
+        <a href="/uber-uns/" hreflang="de">DE</a>
+      </div>
+
+      <a class="header-cta" href="/fr/contactez-nous/">Demander un devis</a>
+
+      <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="ab-hero">
+      <div class="wrap">
+        <p class="section-kicker reveal">À propos</p>
+        <h1 class="reveal">Votre hall,<br>de A à Z.</h1>
+        <p class="reveal">Chaque hall est planifié individuellement et adapté aux souhaits de nos clients.</p>
+      </div>
+    </section>
+
+    <section class="ab-intro">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="section-kicker">Qui sommes-nous</p>
+          <h2>Un seul partenaire, de l’idée au hall terminé.</h2>
+          <p>HALLCON accompagne les entreprises, les industriels et les agriculteurs dans la construction de leur hall. Nous aidons chaque client à concevoir et à planifier son projet, pour que tout se déroule sans mauvaise surprise.</p>
+          <p>Ensuite, nos équipes de montage professionnelles installent le hall rapidement et en toute sécurité. Bois, acier ou béton : nous choisissons avec vous la solution la mieux adaptée à votre usage et à votre budget.</p>
+          <a class="btn btn-green" href="/fr/contactez-nous/">Demander un devis</a>
+        </div>
+        <div class="ab-photo reveal"><img src="/wp-content/uploads/2023/05/DSC06466-scaled.jpg" alt="Équipe HALLCON au travail" loading="lazy"></div>
+      </div>
+    </section>
+
+    <section class="ab-figs">
+      <div class="wrap">
+        <ul><li class="reveal"><strong>22</strong><span>références présentées</span></li><li class="reveal"><strong>3</strong><span>pays : Luxembourg, Belgique, Allemagne</span></li><li class="reveal"><strong>+28 000</strong><span>m² de halls dans nos références</span></li><li class="reveal"><strong>33 m</strong><span>de portée sur notre plus grand projet</span></li></ul>
+      </div>
+    </section>
+
+    <section class="steps ab-steps">
+      <div class="wrap">
+        <p class="section-kicker reveal">Notre méthode</p>
+        <h2 class="section-title reveal">Projeter. Planifier. Construire.</h2>
+        <ol class="steps-list"><li class="step reveal"><span class="step-num">01</span><h3>Projeter</h3><p>Nous écoutons vos besoins et cherchons avec vous la meilleure formule pour votre projet.</p><ul><li>Analyse de votre activité</li><li>Choix du système constructif</li><li>Premier chiffrage</li></ul></li><li class="step reveal"><span class="step-num">02</span><h3>Planifier</h3><p>Chaque projet est planifié de manière stratégique, précise et consciencieuse.</p><ul><li>Plans et calculs</li><li>Coordination des intervenants</li><li>Calendrier des travaux</li></ul></li><li class="step reveal"><span class="step-num">03</span><h3>Construire</h3><p>Nos équipes de montage professionnelles assurent une mise en place fiable et rapide.</p><ul><li>Livraison sur chantier</li><li>Montage de la structure</li><li>Toiture, façade et finitions</li></ul></li></ol>
+      </div>
+    </section>
+
+    <section class="ab-types">
+      <div class="wrap">
+        <div class="ab-types-head">
+          <div><p class="section-kicker reveal">Nos savoir-faire</p><h2 class="section-title reveal">Des halls pour chaque activité.</h2></div>
+          <a class="ab-link reveal" href="/fr/references/">Voir nos références</a>
+        </div>
+        <div class="ab-grid"><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_bois-min.jpg" alt="Halls en bois – HALLCON" loading="lazy"><span>Halls en bois</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_acier-min.jpg" alt="Halls en acier – HALLCON" loading="lazy"><span>Halls en acier</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_industrielle-min.jpg" alt="Constructions industrielles – HALLCON" loading="lazy"><span>Constructions industrielles</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_entrepot-min.jpg" alt="Entrepôts &amp; halls de stockage – HALLCON" loading="lazy"><span>Entrepôts &amp; halls de stockage</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_agricole-min.jpg" alt="Halls agricoles – HALLCON" loading="lazy"><span>Halls agricoles</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_sportifs-min.jpg" alt="Halls de loisir et sportifs – HALLCON" loading="lazy"><span>Halls de loisir et sportifs</span></a><a class="ab-type reveal" href="/fr/references/"><img src="/wp-content/uploads/2023/05/hall_ossature_bois-min.jpg" alt="Constructions à ossature bois – HALLCON" loading="lazy"><span>Constructions à ossature bois</span></a></div>
+      </div>
+    </section>
+
+    <section class="ab-why">
+      <div class="wrap">
+        <p class="section-kicker reveal">Pourquoi HALLCON</p>
+        <h2 class="section-title reveal">Ce qui fait la différence.</h2>
+        <ul><li class="reveal"><b aria-hidden="true">✓</b><h3>Sur mesure</h3><p>Chaque hall est conçu pour votre activité, vos dimensions et votre terrain. Pas de modèle standard imposé.</p></li><li class="reveal"><b aria-hidden="true">✓</b><h3>Un interlocuteur unique</h3><p>De la première esquisse au hall terminé, vous gardez le même partenaire du début à la fin.</p></li><li class="reveal"><b aria-hidden="true">✓</b><h3>Montage professionnel</h3><p>Nos équipes de montage expérimentées installent votre hall rapidement et en toute sécurité.</p></li><li class="reveal"><b aria-hidden="true">✓</b><h3>Bois, acier ou béton</h3><p>Nous maîtrisons les trois matériaux et les combinons selon les besoins de votre projet.</p></li></ul>
+      </div>
+    </section>
+
+    <section class="ab-latest">
+      <div class="wrap">
+        <div class="ab-types-head">
+          <div><p class="section-kicker reveal">Nos dernières réalisations</p><h2 class="section-title reveal">Ils nous ont fait confiance.</h2></div>
+          <a class="ab-link reveal" href="/fr/references/">Toutes nos références</a>
+        </div>
+        <div class="ab-cards"><a class="ab-card reveal" href="/fr/reference/volkaert-peter/"><div><img src="/wp-content/uploads/2023/10/04-3.jpg" alt="Volkaert Peter" loading="lazy"></div><small>Burg-Reuland · 2023</small><strong>Volkaert Peter</strong></a><a class="ab-card reveal" href="/fr/reference/eupen-metal/"><div><img src="/wp-content/uploads/2024/04/21.jpg" alt="Eupen Metal" loading="lazy"></div><small>Raeren · 2023</small><strong>Eupen Metal</strong></a><a class="ab-card reveal" href="/fr/reference/effen-werner-entreprise-de-bus/"><div><img src="/wp-content/uploads/2024/04/Hall-Effen-Werner-00.jpg" alt="Effen &amp; Werner" loading="lazy"></div><small>Mechernich · 2023</small><strong>Effen &amp; Werner</strong></a></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="section-kicker">Votre projet</p>
+          <h2>Parlons de votre hall.</h2>
+          <p>Vous avez une question ou souhaitez recevoir un devis ? Nous nous réjouissons d’avoir de vos nouvelles.</p>
+        </div>
+        <a class="btn btn-green reveal" href="/fr/contactez-nous/">Demander un devis</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <img src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON">
+      <div class="footer-links"><a href="/fr/mentions-legales/">Mentions légales</a><a href="/fr/politique-de-confidentialite/">Protection des données</a><a href="/fr/contactez-nous/">Contact</a></div>
+      <span>© <span id="year"></span> HALLCON</span>
+    </div>
+  </footer>
+
+  <script>
+    /* En-tête : devient blanc au défilement */
+    (function () {
+      const header = document.getElementById("site-header");
+      const sub = document.body.classList.contains("sub-page");
+      const onScroll = () => header.classList.toggle("is-solid", sub || window.scrollY > 60);
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      /* Menu mobile */
+      const burger = document.getElementById("burger");
+      burger.addEventListener("click", () => {
+        const open = header.classList.toggle("menu-open");
+        burger.setAttribute("aria-expanded", String(open));
+        burger.setAttribute("aria-label", open ? "Fermer" : "Menu");
+      });
+    })();
+
+    /* Vidéo : version légère sur mobile, pause si « réduire les animations » */
+    (function () {
+      const video = document.getElementById("hero-video");
+      const toggle = document.getElementById("video-toggle");
+      if (!video || !toggle) return;
+      const small = window.matchMedia("(max-width: 800px)").matches;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const saveData = navigator.connection && navigator.connection.saveData;
+
+      if (reduce || saveData) {
+        toggle.hidden = true;
+        return;
+      }
+
+      video.src = small ? "/assets/hero/hallcon-hero-mobile.mp4" : "/assets/hero/hallcon-hero.mp4";
+      const play = video.play();
+      if (play && play.catch) play.catch(() => {});
+
+      toggle.addEventListener("click", () => {
+        if (video.paused) { video.play(); toggle.textContent = "❚❚"; toggle.setAttribute("aria-label", "Pause"); }
+        else { video.pause(); toggle.textContent = "▶"; toggle.setAttribute("aria-label", "Play"); }
+      });
+    })();
+
+    /* Apparition des blocs au défilement */
+    (function () {
+      const items = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) { items.forEach(el => el.classList.add("is-in")); return; }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+      }, { threshold: .15 });
+      items.forEach(el => io.observe(el));
+    })();
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
