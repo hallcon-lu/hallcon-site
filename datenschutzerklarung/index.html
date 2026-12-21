@@ -399,6 +399,39 @@
     .lg-content li::before { content: ""; position: absolute; left: 0; top: .85em; width: 10px; height: 2px; background: var(--green); }
     .lg-content .lg-card { margin-bottom: 6px; }
   </style>
+
+  <style>
+    .rmap { padding: 110px 0 0; background: #fff; }
+    .rmap-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 34px; }
+    .rmap-head .section-title { margin-bottom: 14px; }
+    .rmap-head p.rmap-text { max-width: 640px; color: var(--text); font-size: 17px; line-height: 1.65; }
+    .rmap-legend { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .rmap-legend li { display: flex; align-items: center; gap: 8px; }
+    .rmap-legend i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; }
+    .rmap-legend .l-ref { background: var(--green); box-shadow: 0 0 0 3px rgba(39,154,47,.25); }
+    .rmap-legend .l-oth { background: #8b918b; width: 10px; height: 10px; }
+    .rmap-legend .l-hq { background: #161816; border: 2px solid var(--green); }
+    .rmap-box { position: relative; height: 560px; background: #e9ece8; }
+    .rmap-canvas { position: absolute; inset: 0; z-index: 0; }
+    .rmap-reset { position: absolute; z-index: 500; top: 16px; right: 16px; border: 0; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; padding: 10px 16px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.15); cursor: pointer; }
+    .rmap-reset:hover { color: var(--green); }
+    .rpin { width: 22px; height: 22px; border-radius: 50%; background: var(--green); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(39,154,47,.28), 0 4px 10px rgba(0,0,0,.3); transition: transform .2s; }
+    .rpin:hover, .rpin.is-current { transform: scale(1.3); }
+    .rpin.is-current { background: #161816; box-shadow: 0 0 0 5px rgba(39,154,47,.6), 0 4px 10px rgba(0,0,0,.3); }
+    .rhq { width: 34px; height: 34px; border-radius: 50%; background: #161816; border: 3px solid var(--green); box-shadow: 0 4px 12px rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+    .rhq span { display: block; width: 20px; height: 16px; background: url("/assets/logo/hallcon-icon-light.png") center / contain no-repeat; }
+    .rmap .leaflet-popup-content-wrapper { border-radius: 12px; padding: 0; overflow: hidden; }
+    .rmap .leaflet-popup-content { margin: 0; width: 250px !important; font-family: inherit; }
+    .rpop img { display: block; width: 100%; height: 140px; object-fit: cover; }
+    .rpop div { padding: 14px 16px 16px; }
+    .rpop small { display: block; color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
+    .rpop strong { display: block; font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; margin-bottom: 10px; }
+    .rpop a { display: inline-block; background: var(--green); color: #fff !important; font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 14px; border-radius: 6px; }
+    .rpop a:hover { background: var(--green-dark); }
+    .rpop.rpop-txt div { padding: 12px 14px; }
+    .rpop.rpop-txt strong { font-size: 15px; margin: 0; }
+    @media (max-width: 640px) { .rmap { padding-top: 70px; } .rmap-box { height: 460px; } }
+  </style>
 </head>
 
 <body class="sub-page">
@@ -445,9 +478,9 @@
 <section id="verantwortlicher"><h2>Verantwortlicher</h2><p>Verantwortlich für die Verarbeitung Ihrer personenbezogenen Daten ist:</p><div class="lg-card"><strong class="lg-name">HALLCON S.à r.l.</strong><p>Z.A.E.R. Op Stackem 5<br>L-9952 Drinklange<br>Luxemburg</p><dl><dt>Telefon</dt><dd><a href="tel:+35227408888">+352 27 40 88 88</a></dd><dt>E-Mail</dt><dd><a href="mailto:info@hall-con.com">info@hall-con.com</a></dd></dl></div></section>
 <section id="daten"><h2>Welche Daten wir erheben</h2><p><strong>Wenn Sie das Kontaktformular ausfüllen:</strong> Ihr Name, Ihre Firma, Ihre Telefonnummer, Ihre E-Mail-Adresse, Angaben zu Ihrem Hallenprojekt (Nutzung, Material, Dach, Maße, Adresse der Baustelle) und Ihre Nachricht. Pflichtangaben sind nur Name und E-Mail-Adresse.</p><p><strong>Wenn Sie uns schreiben oder anrufen:</strong> die Daten, die Sie uns mitteilen, zum Beispiel Ihren Namen, Ihre Kontaktdaten und den Inhalt Ihrer Anfrage.</p><p><strong>Wenn Sie die Website besuchen:</strong> Unser Hoster speichert technische Verbindungsdaten wie IP-Adresse, Browsertyp sowie Datum und Uhrzeit des Besuchs. Diese Daten dienen ausschließlich der Sicherheit und dem reibungslosen Betrieb der Website.</p></section>
 <section id="zwecke"><h2>Wofür wir Ihre Daten verwenden</h2><p>Wir verwenden Ihre Daten, um:</p><ul><li>Ihre Anfrage zu beantworten und Sie zu kontaktieren;</li><li>ein Angebot für Ihr Hallenprojekt zu erstellen;</li><li>die Sicherheit und den Betrieb der Website zu gewährleisten.</li></ul><p>Die Bearbeitung Ihrer Anfrage beruht auf vorvertraglichen Maßnahmen auf Ihre Anfrage hin (Art. 6 Abs. 1 lit. b DSGVO). Die Sicherheit der Website beruht auf unserem berechtigten Interesse (Art. 6 Abs. 1 lit. f DSGVO).</p><p>Wir verkaufen Ihre Daten nicht und nutzen sie nicht zu Werbezwecken.</p></section>
-<section id="empfaenger"><h2>Wer Ihre Daten erhält</h2><p>Zugriff auf Ihre Daten haben nur die Personen bei HALLCON, die Ihre Anfrage bearbeiten. Wir arbeiten mit folgenden Dienstleistern zusammen:</p><ul><li><strong>Web3Forms</strong> (<a href="https://web3forms.com" target="_blank" rel="noopener">web3forms.com</a>): leitet den Inhalt des Kontaktformulars an unser E-Mail-Postfach weiter.</li><li><strong>GitHub, Inc.</strong> (GitHub Pages): Hosting der Website.</li><li><strong>Google</strong> (Google Maps): nur wenn Sie auf der Kontaktseite auf „Karte anzeigen“ klicken.</li></ul><p>Diese Dienstleister können Daten außerhalb der Europäischen Union verarbeiten, insbesondere in den USA. In diesem Fall erfolgt die Übermittlung auf Grundlage der in der DSGVO vorgesehenen Garantien, etwa eines Angemessenheitsbeschlusses oder von Standardvertragsklauseln.</p></section>
+<section id="empfaenger"><h2>Wer Ihre Daten erhält</h2><p>Zugriff auf Ihre Daten haben nur die Personen bei HALLCON, die Ihre Anfrage bearbeiten. Wir arbeiten mit folgenden Dienstleistern zusammen:</p><ul><li><strong>Web3Forms</strong> (<a href="https://web3forms.com" target="_blank" rel="noopener">web3forms.com</a>): leitet den Inhalt des Kontaktformulars an unser E-Mail-Postfach weiter.</li><li><strong>GitHub, Inc.</strong> (GitHub Pages): Hosting der Website.</li><li><strong>CARTO</strong> und <strong>OpenStreetMap</strong>: Hintergrund der Karte unserer Projekte unten auf den Seiten. Um die Karte anzuzeigen, lädt Ihr Browser Bilder von deren Servern, die dabei Ihre IP-Adresse erhalten.</li></ul><p>Diese Dienstleister können Daten außerhalb der Europäischen Union verarbeiten, insbesondere in den USA. In diesem Fall erfolgt die Übermittlung auf Grundlage der in der DSGVO vorgesehenen Garantien, etwa eines Angemessenheitsbeschlusses oder von Standardvertragsklauseln.</p></section>
 <section id="speicherdauer"><h2>Speicherdauer</h2><p>Wir speichern Ihre Anfragen so lange, wie es für die Beantwortung und die Betreuung Ihres Projekts nötig ist. Kommt kein Vertrag zustande, werden sie spätestens drei Jahre nach unserem letzten Kontakt gelöscht. Kommt ein Vertrag zustande, bewahren wir bestimmte Daten so lange auf, wie es das Gesetz vorschreibt, insbesondere aus buchhalterischen Gründen.</p></section>
-<section id="cookies"><h2>Cookies</h2><p>Unsere Website verwendet weder Werbe-Cookies noch Tools zur Reichweitenmessung wie Google Analytics.</p><p>Wenn Sie auf der Kontaktseite auf „Karte anzeigen“ klicken, wird die Karte von Google Maps geladen. Google kann dann Cookies setzen und Daten erheben, gemäß seiner eigenen <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a>. Ohne diesen Klick werden keine Daten an Google übermittelt.</p><p>Die Links zu Facebook und Instagram sind einfache Links: Es werden keine Daten an diese Netzwerke übermittelt, solange Sie sie nicht anklicken.</p></section>
+<section id="cookies"><h2>Cookies</h2><p>Unsere Website verwendet weder Werbe-Cookies noch Tools zur Reichweitenmessung wie Google Analytics.</p><p>Die Karte unserer Projekte unten auf den Seiten verwendet keine Cookies. Ihre Kartenbilder werden von den Servern von CARTO und OpenStreetMap geladen, sobald Sie diesen Bereich der Seite erreichen.</p><p>Der Link „Route planen“ öffnet Google Maps in einem neuen Tab. Google verarbeitet Ihre Daten dann gemäß seiner eigenen <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Datenschutzerklärung</a>. Ohne diesen Klick werden keine Daten an Google übermittelt.</p><p>Die Links zu Facebook und Instagram sind einfache Links: Es werden keine Daten an diese Netzwerke übermittelt, solange Sie sie nicht anklicken.</p></section>
 <section id="rechte"><h2>Ihre Rechte</h2><p>Nach der DSGVO haben Sie folgende Rechte:</p><ul><li>Recht auf Auskunft;</li><li>Recht auf Berichtigung;</li><li>Recht auf Löschung;</li><li>Recht auf Einschränkung der Verarbeitung;</li><li>Widerspruchsrecht;</li><li>Recht auf Datenübertragbarkeit.</li></ul><p>Um diese Rechte auszuüben, schreiben Sie uns an <a href="mailto:info@hall-con.com">info@hall-con.com</a> oder per Post an die oben genannte Adresse. Wir antworten Ihnen innerhalb eines Monats.</p><p>Sie können sich außerdem bei der luxemburgischen Aufsichtsbehörde beschweren:</p><p><strong>Commission nationale pour la protection des données (CNPD)</strong><br>15, boulevard du Jazz<br>L-4370 Belvaux<br>Luxemburg<br><a href="https://cnpd.public.lu" target="_blank" rel="noopener">cnpd.public.lu</a></p></section>
 <section id="sicherheit"><h2>Sicherheit</h2><p>Die Website ist vollständig über eine sichere Verbindung (HTTPS) erreichbar. Die Daten, die Sie in das Formular eingeben, werden bei der Übertragung verschlüsselt.</p></section>
 <section id="aenderungen"><h2>Änderungen</h2><p>Wir können diese Datenschutzerklärung aktualisieren, zum Beispiel wenn sich die Website weiterentwickelt. Es gilt stets die auf dieser Seite veröffentlichte Fassung. Siehe auch unser <a href="/impressum/">Impressum</a>.</p></section>
@@ -464,6 +497,19 @@
         </div>
         <a class="btn btn-green reveal" href="/kontakt/">Kontakt aufnehmen</a>
       </div>
+    </section>
+
+  
+    <!-- CARTE DES RÉFÉRENCES -->
+    <section class="rmap" aria-label="Unsere Projekte auf der Karte">
+      <div class="wrap">
+        <div class="rmap-head">
+          <div><p class="section-kicker">Wo wir bauen</p><h2 class="section-title">Unsere Projekte auf der Karte</h2><p class="rmap-text">Mehr als 70 Hallen in Luxemburg, Belgien und Deutschland. Klicken Sie auf einen grünen Punkt, um die vollständige Referenz zu sehen.</p></div>
+          <ul class="rmap-legend"><li><i class="l-ref"></i>Referenzen ansehen</li><li><i class="l-oth"></i>Weitere Projekte</li><li><i class="l-hq"></i>HALLCON Firmensitz</li></ul>
+        </div>
+      </div>
+      <div class="rmap-box" id="rmap"><div class="rmap-canvas"></div><button class="rmap-reset" type="button">Gesamtansicht</button></div>
+      <script type="application/json" id="rmap-data">{"refs": [{"lat": 53.5761, "lng": 9.73022, "name": "Handwerker Höfe", "href": "/reference/handwerker-hofe/", "img": "/assets/lot-3/2023-05-EP03449-022.jpg", "meta": "Wedel · 2019"}, {"lat": 50.21258, "lng": 5.88288, "name": "Kockelmann", "href": "/reference/kockelmann-lubricants/", "img": "/assets/lot-2/2023-05-DSC06857-scaled.jpg", "meta": "Courtil · 2018"}, {"lat": 50.33771, "lng": 6.08482, "name": "Belwood", "href": "/reference/belwood/", "img": "/assets/lot-2/2023-05-holzhalle-belwood-hilger-bau-luxemburg4-scaled.jpg", "meta": "Kaiserbaracke · 2020"}, {"lat": 50.29193, "lng": 6.08809, "name": "New Laser", "href": "/reference/new-laser/", "img": "/assets/lot-1/2023-05-DSC06618-1-scaled.jpg", "meta": "St. Vith · 2019"}, {"lat": 50.28935, "lng": 6.0869, "name": "LifeLive", "href": "/reference/lifelive/", "img": "/assets/lot-2/2023-05-DSC06660-scaled.jpg", "meta": "St. Vith · 2018"}, {"lat": 50.33, "lng": 6.05, "name": "Reithalle", "href": "/reference/reithalle/", "img": "/assets/lot-2/2023-05-DSC06763-scaled.jpg", "meta": "Recht · 2018"}, {"lat": 50.2597, "lng": 6.0678, "name": "Crombach", "href": "/reference/crombach/", "img": "/assets/lot-2/2023-05-DSC06805-scaled.jpg", "meta": "Crombach · 2018"}, {"lat": 50.46208, "lng": 6.20866, "name": "Paul Weynand", "href": "/reference/paul-weynand/", "img": "/assets/lot-1/2023-05-DSC06583-scaled.jpg", "meta": "Elsenborn · 2018"}, {"lat": 50.29026, "lng": 6.08777, "name": "K-Therm", "href": "/reference/k-therm/", "img": "/assets/lot-3/2023-08-k-term-hallenbau-scaled.jpg", "meta": "St. Vith · 2020"}, {"lat": 49.56842, "lng": 5.93726, "name": "Plastipak LuxPET", "href": "/reference/plastipak-luxpet-ag/", "img": "/assets/lot-3/2023-10-06-1.jpg", "meta": "Bascharage · 2022"}, {"lat": 49.90521, "lng": 6.11696, "name": "CFL Flebour", "href": "/reference/cfl-flebour/", "img": "/assets/lot-1/2023-10-02-2.jpg", "meta": "Flebour · 2020"}, {"lat": 50.16349, "lng": 6.06464, "name": "Volkaert Peter", "href": "/reference/volkaert-peter/", "img": "/assets/lot-1/2023-10-04-3.jpg", "meta": "Burg-Reuland · 2023"}, {"lat": 50.67977, "lng": 6.09008, "name": "Eupen Metal", "href": "/reference/eupen-metal/", "img": "/assets/lot-3/2024-04-21.jpg", "meta": "Raeren · 2023"}, {"lat": 50.68107, "lng": 6.08968, "name": "E-Technik", "href": "/reference/e-technik/", "img": "/assets/lot-1/2024-04-Hall_E-Technik07.jpg", "meta": "Raeren · 2022"}, {"lat": 50.64193, "lng": 6.6942, "name": "KFZ Meuser", "href": "/reference/kfz-meuser/", "img": "/assets/lot-1/2024-04-Hall-KFZ-MEUSER-01.jpg", "meta": "Mechernich · 2019"}, {"lat": 50.61763, "lng": 5.83317, "name": "Delka", "href": "/reference/delka/", "img": "/assets/lot-1/2024-04-Hall_Delka11.jpg", "meta": "Verviers · 2019"}, {"lat": 50.6416, "lng": 6.69407, "name": "Effen & Werner", "href": "/reference/effen-werner-busunternehmen/", "img": "/assets/lot-2/2024-04-Hall-Effen-Werner-00.jpg", "meta": "Mechernich · 2023"}, {"lat": 50.549, "lng": 6.5756, "name": "Linden Chemie", "href": "/reference/linden-chemie-produktionshalle/", "img": "/assets/lot-1/2024-04-Hall-Linde-Chemie-06.jpg", "meta": "Kall · 2021"}, {"lat": 50.54994, "lng": 6.5771, "name": "Linden Chemie", "href": "/reference/linden-chemie-lagerhalle/", "img": "/assets/lot-2/2024-04-Hall-Linde-Chemie-12-1.jpg", "meta": "Kall · 2022"}, {"lat": 50.5512, "lng": 6.57824, "name": "Maschinenverleih", "href": "/reference/maschinenverleih-eifel/", "img": "/assets/lot-3/2024-04-Hall-Lutterbach_Maschinenverleih-Eifel-11.jpg", "meta": "Kall · 2019"}, {"lat": 50.62015, "lng": 6.6494, "name": "Wurthmann", "href": "/reference/holger-wurthmann-grosstierpraxis/", "img": "/assets/lot-3/2024-04-Hall-Wurthmann-Praxis-02.jpg", "meta": "Mechernich · 2020"}, {"lat": 51.1665, "lng": 6.90315, "name": "SmartUP", "href": "/reference/smartup-hilden/", "img": "/assets/lot-2/2024-05-01.jpg", "meta": "Hilden · 2022"}], "others": [[50.3396, 6.0287, "Gebrüder Lenges"], [50.1822, 8.201, "Lionsstar GmbH"], [50.0101, 6.0924, "Elektro Born & Meyer SARL"], [50.995, 5.9282, "Rombey"], [50.2312, 6.0812, "Neissen Autoservice"], [49.8996, 6.0903, "CFL Michelau"], [49.732, 9.279, "SmartUP Bürgstadt"], [50.0392, 5.9877, "Felten Frères et Fils S.àr.l."], [50.2798, 6.037, "Schreinerei Geiben"], [50.4084, 6.5543, "Fahrzeughandel"], [50.2903, 6.0878, "PCF s.a."], [50.4231, 6.1925, "Mertes Energie PGmbH"], [47.9885, 9.7728, "SmartUP Biberach"], [49.5954, 6.1088, "LuxAmbulance"], [50.9956, 5.925, "TP3 Planungsgesellschaft mbH"], [50.2832, 6.0981, "Autobus Blaise"], [50.3729, 6.5035, "THG Bau GmbH"], [53.8234, 10.5055, "Lagerpark Stefan Gerth"], [50.4368, 6.6507, "DRK Blankenheim"], [50.5589, 6.4959, "Pappenfabrik Nierfeld Josef Piront GmbH & Co. KG"], [50.4565, 6.3928, "Arenbergisches Forstamt"], [50.6473, 6.8067, "Kona Kaffeerösterei"], [50.6443, 6.7975, "Fliesen und Naturstein Hamm"], [50.4927, 6.4732, "HOLTEC GmbH & Co. KG"], [50.2917, 6.668, "Lagerhalle Hillesheim"], [50.2378, 6.6699, "MAN Truck & Bus Service Gerolstein"], [50.3338, 6.5198, "Backes Bau und Transporte"], [50.1797, 6.2224, "Emdesa"], [50.6543, 6.8204, "Rupperath"], [50.3102, 11.8762, "SmartUP Hof"], [52.5088, 9.4805, "SmartUP Neustadt"], [49.7857, 6.0616, "Schmitgen Reckinger Lagerhalle"], [50.6542, 6.1831, "CFM Schiller Schweißerei"], [50.6053, 5.7172, "Hydrotools Esxtension"], [50.5462, 6.7602, "DRK Bad Münstereifel"], [50.6325, 6.9492, "Rheindesign"], [50.6374, 6.0132, "Sebastien Post"], [50.6798, 6.0835, "Ossemann Gartenbau"], [49.327, 8.5356, "Altenberger Produktionshalle"], [50.6356, 6.0418, "Dany Braun"], [50.7763, 8.5853, "SmartUP Gladenbach"], [48.5827, 8.7609, "SmartUP Jettingen"], [50.3024, 6.343, "Eichten Werkzeugmaschinen"], [50.4096, 6.5535, "Gewerbehalle Hütter"], [50.7506, 6.7758, "Lagerhalle Wahl & Vogelsang"], [50.8753, 6.4792, "Vision Holz"], [50.6203, 5.9994, "Van Cauteren Pferdestall"], [49.5081, 6.102, "Maecolux & Questa"], [50.6157, 6.6544, "X-Lighting Veranstaltungstechnik GmbH"], [50.6418, 6.0195, "Orthopädie Burtscheidt"], [50.8756, 6.4792, "Vontz Andreas  Gewerbehalle"], [50.6414, 6.0079, "Eupen Pneus"], [50.1162, 6.0362, "J-Reiff Schafstall"], [50.7193, 5.9866, "Steffens  Lagerhalle"], [50.6532, 6.8209, "Rupperath"], [50.633, 6.9556, "Rheindesign"]], "hq": [50.12753, 6.01084], "center": [50.35, 6.25], "see": "Zur Referenz", "hqName": "HALLCON Firmensitz", "route": "Route planen", "current": null}</script>
     </section>
 
   </main>
@@ -529,6 +575,58 @@
     })();
 
     document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Carte des références : chargée à l’approche (Leaflet + fonds CARTO/OpenStreetMap) */
+    (function () {
+      const box = document.getElementById("rmap");
+      if (!box) return;
+      const D = JSON.parse(document.getElementById("rmap-data").textContent);
+      const base = "/wp-content/themes/hallcon/static/leaflet/";
+      let started = false;
+      function start() {
+        if (started) return; started = true;
+        const css = document.createElement("link"); css.rel = "stylesheet"; css.href = base + "leaflet.css"; document.head.appendChild(css);
+        const js = document.createElement("script"); js.src = base + "leaflet.js"; js.onload = build; document.body.appendChild(js);
+      }
+      function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+      function build() {
+        const map = L.map(box.querySelector(".rmap-canvas"), { scrollWheelZoom: false, zoomControl: true });
+        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+          maxZoom: 19, subdomains: "abcd",
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+        }).addTo(map);
+        D.others.forEach(o => {
+          L.circleMarker([o[0], o[1]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#8b918b", fillOpacity: 1 })
+            .addTo(map).bindPopup('<div class="rpop rpop-txt"><div><strong>' + esc(o[2]) + '</strong></div></div>');
+        });
+        let current = null;
+        D.refs.forEach(r => {
+          const cur = D.current && D.current === r.href;
+          const icon = L.divIcon({ className: "", html: '<div class="rpin' + (cur ? " is-current" : "") + '"></div>', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -12] });
+          const m = L.marker([r.lat, r.lng], { icon: icon, zIndexOffset: cur ? 1000 : 500, title: r.name }).addTo(map)
+            .bindPopup('<div class="rpop"><a href="' + r.href + '" style="all:unset;cursor:pointer;display:block"><img src="' + r.img + '" alt=""></a><div><small>' + esc(r.meta) + '</small><strong>' + esc(r.name) + '</strong><a href="' + r.href + '">' + esc(D.see) + ' →</a></div></div>');
+          if (cur) current = m;
+        });
+        const hq = L.divIcon({ className: "", html: '<div class="rhq"><span></span></div>', iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -18] });
+        L.marker(D.hq, { icon: hq, zIndexOffset: 2000, title: D.hqName }).addTo(map)
+          .bindPopup('<div class="rpop rpop-txt"><div><strong>' + esc(D.hqName) + '</strong><p style="margin:6px 0 10px;color:#555a55;font-size:13px">Z.A.E.R. Op Stackem 5<br>L-9952 Drinklange</p><a href="https://www.google.com/maps/dir/?api=1&destination=Op+Stackem+5,+9952+Drinklange,+Luxembourg" target="_blank" rel="noopener">' + esc(D.route) + ' →</a></div></div>');
+        const home = () => {
+          if (current) { map.setView(current.getLatLng(), 9); current.openPopup(); }
+          else map.setView(D.center, window.innerWidth < 700 ? 7 : 8);
+        };
+        home();
+        box.querySelector(".rmap-reset").addEventListener("click", () => { map.closePopup(); map.setView(D.center, window.innerWidth < 700 ? 7 : 8); });
+        /* molette activée seulement après un clic sur la carte */
+        map.on("click", () => map.scrollWheelZoom.enable());
+        map.on("mouseout", () => map.scrollWheelZoom.disable());
+      }
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { start(); io.disconnect(); } }, { rootMargin: "400px" });
+        io.observe(box);
+      } else start();
+    })();
   </script>
 </body>
 </html>
