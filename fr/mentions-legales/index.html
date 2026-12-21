@@ -409,6 +409,7 @@
     .rmap-legend .l-hq { background: #161816; border: 2px solid var(--green); }
     .rmap-box { position: relative; height: 560px; background: #e9ece8; }
     .rmap-canvas { position: absolute; inset: 0; z-index: 0; }
+    .rmap .leaflet-tile-pane { filter: grayscale(.85) contrast(.95) brightness(1.04); }
     .rmap-reset { position: absolute; z-index: 500; top: 16px; right: 16px; border: 0; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; padding: 10px 16px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.15); cursor: pointer; }
     .rmap-reset:hover { color: var(--green); }
     .rpin { width: 22px; height: 22px; border-radius: 50%; background: var(--green); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(39,154,47,.28), 0 4px 10px rgba(0,0,0,.3); transition: transform .2s; }
@@ -477,7 +478,7 @@
 <section id="conditions"><h2>Conditions d’utilisation</h2><p>Toute personne qui consulte ce site (ci-après « l’utilisateur ») accepte les présentes conditions d’utilisation. L’utilisateur est seul responsable du respect des lois et réglementations du pays depuis lequel il consulte le site.</p><p>HALLCON peut modifier ces conditions à tout moment. Les conditions applicables sont celles publiées sur le site au moment de sa consultation. La nullité d’une disposition n’affecte pas la validité des autres.</p></section>
 <section id="responsabilite"><h2>Responsabilité</h2><p>Les informations publiées sur ce site sont fournies à titre indicatif et peuvent être modifiées sans préavis. Malgré tout le soin apporté à leur rédaction, HALLCON ne peut garantir qu’elles sont complètes, exactes et à jour. Seule une offre écrite de HALLCON engage la société.</p><p>HALLCON ne saurait être tenue responsable des dommages directs ou indirects résultant de l’utilisation de ce site ou de l’impossibilité d’y accéder.</p></section>
 <section id="liens"><h2>Liens vers d’autres sites</h2><p>Ce site contient des liens vers d’autres sites, par exemple Facebook, Instagram ou Google Maps. HALLCON n’a aucun contrôle sur ces sites et décline toute responsabilité quant à leur contenu et à leurs pratiques en matière de données personnelles.</p></section>
-<section id="donnees"><h2>Données personnelles et cookies</h2><p>Ce site n’utilise ni cookies publicitaires ni outil de mesure d’audience. Les informations que vous saisissez dans le formulaire de contact sont transmises par le service Web3Forms et servent uniquement à répondre à votre demande. La carte de nos réalisations utilise les fonds de carte de CARTO et d’OpenStreetMap ; Google Maps ne s’ouvre que si vous cliquez sur « Itinéraire ».</p><p>Pour en savoir plus sur le traitement de vos données et sur vos droits, consultez notre <a href="/fr/politique-de-confidentialite/">politique de confidentialité</a>.</p></section>
+<section id="donnees"><h2>Données personnelles et cookies</h2><p>Ce site n’utilise ni cookies publicitaires ni outil de mesure d’audience. Les informations que vous saisissez dans le formulaire de contact sont transmises par le service Web3Forms et servent uniquement à répondre à votre demande. La carte de nos réalisations utilise les fonds de carte d’OpenStreetMap ; Google Maps ne s’ouvre que si vous cliquez sur « Itinéraire ».</p><p>Pour en savoir plus sur le traitement de vos données et sur vos droits, consultez notre <a href="/fr/politique-de-confidentialite/">politique de confidentialité</a>.</p></section>
 <section id="droit"><h2>Droit applicable</h2><p>Les présentes mentions légales sont soumises au droit luxembourgeois. En cas de litige, les tribunaux du Grand-Duché de Luxembourg sont seuls compétents.</p></section>
         </div>
       </div>
@@ -500,7 +501,7 @@
       <div class="wrap">
         <div class="rmap-head">
           <div><p class="section-kicker">Où nous construisons</p><h2 class="section-title">Nos réalisations sur la carte</h2><p class="rmap-text">Plus de 70 halls construits au Luxembourg, en Belgique et en Allemagne. Cliquez sur un point vert pour découvrir la référence complète.</p></div>
-          <ul class="rmap-legend"><li><i class="l-ref"></i>Références à découvrir</li><li><i class="l-oth"></i>Autres réalisations</li><li><i class="l-hq"></i>Siège HALLCON</li></ul>
+          <ul class="rmap-legend"><li><i class="l-ref"></i>Références à découvrir</li><li><i class="l-oth"></i>Autres réalisations</li></ul>
         </div>
       </div>
       <div class="rmap-box" id="rmap"><div class="rmap-canvas"></div><button class="rmap-reset" type="button">Vue d’ensemble</button></div>
@@ -573,7 +574,7 @@
   </script>
 
   <script>
-    /* Carte des références : chargée à l’approche (Leaflet + fonds CARTO/OpenStreetMap) */
+    /* Carte des références : chargée à l’approche (Leaflet + OpenStreetMap) */
     (function () {
       const box = document.getElementById("rmap");
       if (!box) return;
@@ -588,9 +589,9 @@
       function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
       function build() {
         const map = L.map(box.querySelector(".rmap-canvas"), { scrollWheelZoom: false, zoomControl: true });
-        L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
-          maxZoom: 19, subdomains: "abcd",
-          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
         }).addTo(map);
         D.others.forEach(o => {
           L.circleMarker([o[0], o[1]], { radius: 5, color: "#fff", weight: 1.5, fillColor: "#8b918b", fillOpacity: 1 })
@@ -604,9 +605,6 @@
             .bindPopup('<div class="rpop"><a href="' + r.href + '" style="all:unset;cursor:pointer;display:block"><img src="' + r.img + '" alt=""></a><div><small>' + esc(r.meta) + '</small><strong>' + esc(r.name) + '</strong><a href="' + r.href + '">' + esc(D.see) + ' →</a></div></div>');
           if (cur) current = m;
         });
-        const hq = L.divIcon({ className: "", html: '<div class="rhq"><span></span></div>', iconSize: [34, 34], iconAnchor: [17, 17], popupAnchor: [0, -18] });
-        L.marker(D.hq, { icon: hq, zIndexOffset: 2000, title: D.hqName }).addTo(map)
-          .bindPopup('<div class="rpop rpop-txt"><div><strong>' + esc(D.hqName) + '</strong><p style="margin:6px 0 10px;color:#555a55;font-size:13px">Z.A.E.R. Op Stackem 5<br>L-9952 Drinklange</p><a href="https://www.google.com/maps/dir/?api=1&destination=Op+Stackem+5,+9952+Drinklange,+Luxembourg" target="_blank" rel="noopener">' + esc(D.route) + ' →</a></div></div>');
         const home = () => {
           if (current) { map.setView(current.getLatLng(), 9); current.openPopup(); }
           else map.setView(D.center, window.innerWidth < 700 ? 7 : 8);
