@@ -217,11 +217,48 @@
     /* =========================================================
        PIED DE PAGE
     ========================================================= */
-    .site-footer { padding: 40px 0; background: #111311; color: rgba(255,255,255,.6); font-size: 13px; }
-    .site-footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; }
-    .site-footer img { width: 110px; height: auto; }
+    .site-footer { padding: 70px 0 30px; background: #111311; color: rgba(255,255,255,.65); font-size: 14px; }
+    .ft-top { display: grid; grid-template-columns: 1.3fr 1.2fr 1fr .9fr; gap: 40px; padding-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .ft-brand img { width: 130px; height: auto; margin-bottom: 16px; }
+    .ft-brand p { max-width: 260px; line-height: 1.6; }
+    .ft-col h3 { color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
+    .ft-contact, .ft-nav { list-style: none; display: grid; gap: 12px; }
+    .ft-contact a { display: flex; gap: 12px; align-items: flex-start; color: rgba(255,255,255,.8); line-height: 1.5; }
+    .ft-contact svg { width: 17px; height: 17px; fill: var(--green); flex: none; margin-top: 2px; }
+    .ft-contact a:hover, .ft-nav a:hover { color: #fff; }
+    .ft-nav a { color: rgba(255,255,255,.8); }
+    .ft-social { display: flex; gap: 10px; }
+    .ft-social a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); transition: background .2s, border-color .2s; }
+    .ft-social svg { width: 19px; height: 19px; fill: #fff; }
+    .ft-social a:hover { background: var(--green); border-color: var(--green); }
+    .ft-bottom { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; padding-top: 24px; font-size: 13px; }
     .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
     .footer-links a:hover { color: #fff; }
+    @media (max-width: 900px) { .ft-top { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .ft-top { grid-template-columns: 1fr; gap: 30px; } .site-footer { padding-top: 50px; } }
+
+    /* barre de contact au-dessus du menu */
+    .topbar { max-height: 40px; overflow: hidden; transition: max-height .35s ease, opacity .35s ease; }
+    .topbar-in { width: var(--wrap); margin: 0 auto 10px; display: flex; align-items: center; gap: 26px; justify-content: flex-end; font-size: 13px; font-weight: 600; }
+    .tb-item { display: inline-flex; align-items: center; gap: 7px; color: rgba(255,255,255,.92); text-shadow: 0 1px 6px rgba(0,0,0,.35); }
+    .tb-item svg { width: 15px; height: 15px; fill: #7fd786; flex: none; }
+    .tb-item:hover { color: #fff; }
+    .tb-social { display: inline-flex; gap: 6px; }
+    .tb-social a { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: rgba(255,255,255,.16); }
+    .tb-social svg { width: 15px; height: 15px; fill: #fff; }
+    .tb-social a:hover { background: var(--green); }
+    .is-solid .topbar, .menu-open .topbar { background: var(--light); }
+    .is-solid .topbar-in, .menu-open .topbar-in { margin-bottom: 0; padding: 7px 0; }
+    .is-solid .tb-item, .menu-open .tb-item { color: var(--ink); text-shadow: none; }
+    .is-solid .tb-item svg, .menu-open .tb-item svg { fill: var(--green); }
+    .is-solid .tb-social a, .menu-open .tb-social a { background: var(--green); }
+    @media (max-width: 980px) { .tb-addr { display: none; } }
+    @media (max-width: 640px) {
+      .topbar-in { width: 94%; gap: 14px; justify-content: space-between; margin-bottom: 8px; font-size: 12px; }
+      .tb-item svg { width: 14px; height: 14px; }
+      .tb-mail-txt { display: none; }
+    }
+    @media (max-width: 400px) { .tb-item:nth-child(2) span { display: none; } .tb-item:nth-child(2) { width: 28px; height: 28px; justify-content: center; border-radius: 50%; background: rgba(255,255,255,.16); margin-left: auto; } .tb-item:nth-child(2) svg { fill: #fff; } .is-solid .tb-item:nth-child(2), .menu-open .tb-item:nth-child(2) { background: var(--green); } .is-solid .tb-item:nth-child(2) svg, .menu-open .tb-item:nth-child(2) svg { fill: #fff; } .topbar-in { gap: 6px; } .tb-item:first-child { margin-right: auto; } }
 
     /* =========================================================
        TABLETTE ET MOBILE
@@ -466,6 +503,14 @@
 <body>
 
   <header class="site-header" id="site-header">
+    <div class="topbar">
+      <div class="topbar-in">
+        <a class="tb-item" href="tel:+35227408888"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg><span>+352 27 40 88 88</span></a>
+        <a class="tb-item" href="mailto:info@hall-con.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg><span>info@hall-con.com</span></a>
+        <a class="tb-item tb-addr" href="https://www.google.com/maps/search/?api=1&amp;query=Op+Stackem+5,+9952+Drinklange,+Luxembourg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Z.A.E.R. Op Stackem 5, L-9952 Drinklange</span></a>
+        <span class="tb-social"><a href="https://www.facebook.com/Hallconsarl" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.93.26-1.56 1.6-1.56h1.7V4.1a23 23 0 0 0-2.5-.13c-2.47 0-4.16 1.5-4.16 4.27v2.4H7.3v3.2h2.84V22z"/></svg></a><a href="https://www.instagram.com/hallcon_sarl/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 8c-.06-1.3-.35-2.45-1.3-3.4S18.5 3.36 17.2 3.3C15.9 3.2 8.1 3.2 6.8 3.3c-1.3.06-2.45.35-3.4 1.3S2.16 6.7 2.1 8c-.08 1.3-.08 9.1 0 10.4.06 1.3.35 2.45 1.3 3.4s2.1 1.24 3.4 1.3c1.3.08 9.1.08 10.4 0 1.3-.06 2.45-.35 3.4-1.3s1.24-2.1 1.3-3.4c.08-1.3.08-9.1 0-10.4zM19.9 19.6a3.3 3.3 0 0 1-1.85 1.85c-1.28.5-4.32.39-5.73.39s-4.46.11-5.73-.39a3.3 3.3 0 0 1-1.85-1.85c-.5-1.28-.39-4.32-.39-5.73s-.11-4.46.39-5.73A3.3 3.3 0 0 1 6.6 6.3c1.28-.5 4.32-.39 5.73-.39s4.46-.11 5.73.39a3.3 3.3 0 0 1 1.85 1.85c.5 1.28.39 4.32.39 5.73s.11 4.46-.39 5.73z" transform="translate(-.3 -1.6)"/></svg></a></span>
+      </div>
+    </div>
     <div class="wrap">
       <a class="logo" href="/fr/" aria-label="HALLCON">
         <img class="logo-light" src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON">
@@ -590,9 +635,16 @@
 
   <footer class="site-footer">
     <div class="wrap">
-      <img src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON">
-      <div class="footer-links"><a href="/fr/mentions-legales/">Mentions légales</a><a href="/fr/politique-de-confidentialite/">Protection des données</a><a href="/fr/contactez-nous/">Contact</a></div>
-      <span>© <span id="year"></span> HALLCON</span>
+      <div class="ft-top">
+        <div class="ft-brand"><img src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON"><p>Projeter. Planifier. Construire. Des halls sur mesure au Luxembourg, en Belgique et en Allemagne.</p></div>
+        <div class="ft-col"><h3>Contact</h3><ul class="ft-contact"><li><a href="tel:+35227408888"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>+352 27 40 88 88</a></li><li><a href="mailto:info@hall-con.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg>info@hall-con.com</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Op+Stackem+5,+9952+Drinklange,+Luxembourg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Z.A.E.R. Op Stackem 5<br>L-9952 Drinklange</span></a></li></ul></div>
+        <div class="ft-col"><h3>Navigation</h3><ul class="ft-nav"><li><a href="/fr/references/">Références</a></li><li><a href="/fr/videos/">Vidéos</a></li><li><a href="/fr/a-propos/">À propos</a></li><li><a href="/fr/contactez-nous/">Contact</a></li></ul></div>
+        <div class="ft-col"><h3>Suivez-nous</h3><div class="ft-social"><a href="https://www.facebook.com/Hallconsarl" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.93.26-1.56 1.6-1.56h1.7V4.1a23 23 0 0 0-2.5-.13c-2.47 0-4.16 1.5-4.16 4.27v2.4H7.3v3.2h2.84V22z"/></svg></a><a href="https://www.instagram.com/hallcon_sarl/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 8c-.06-1.3-.35-2.45-1.3-3.4S18.5 3.36 17.2 3.3C15.9 3.2 8.1 3.2 6.8 3.3c-1.3.06-2.45.35-3.4 1.3S2.16 6.7 2.1 8c-.08 1.3-.08 9.1 0 10.4.06 1.3.35 2.45 1.3 3.4s2.1 1.24 3.4 1.3c1.3.08 9.1.08 10.4 0 1.3-.06 2.45-.35 3.4-1.3s1.24-2.1 1.3-3.4c.08-1.3.08-9.1 0-10.4zM19.9 19.6a3.3 3.3 0 0 1-1.85 1.85c-1.28.5-4.32.39-5.73.39s-4.46.11-5.73-.39a3.3 3.3 0 0 1-1.85-1.85c-.5-1.28-.39-4.32-.39-5.73s-.11-4.46.39-5.73A3.3 3.3 0 0 1 6.6 6.3c1.28-.5 4.32-.39 5.73-.39s4.46-.11 5.73.39a3.3 3.3 0 0 1 1.85 1.85c.5 1.28.39 4.32.39 5.73s.11 4.46-.39 5.73z" transform="translate(-.3 -1.6)"/></svg></a></div></div>
+      </div>
+      <div class="ft-bottom">
+        <span>© <span id="year"></span> HALLCON</span>
+        <div class="footer-links"><a href="/fr/mentions-legales/">Mentions légales</a><a href="/fr/politique-de-confidentialite/">Protection des données</a><a href="/fr/contactez-nous/">Contact</a></div>
+      </div>
     </div>
   </footer>
 
