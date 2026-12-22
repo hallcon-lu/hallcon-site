@@ -133,6 +133,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/effen-werner-busunternehmen/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/energiebau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/energiebau/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/eupen-metal/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/eupen-metal/"/>
@@ -437,6 +445,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/effen-werner-busunternehmen/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/energiebau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/energiebau/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/eupen-metal/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/eupen-metal/"/>
@@ -711,6 +727,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/effen-werner-entreprise-de-bus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/effen-werner-bus-company/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/effen-werner-busunternehmen/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/energiebau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/energiebau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/energiebau/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/eupen-metal/</loc>
