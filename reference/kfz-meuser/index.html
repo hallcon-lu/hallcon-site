@@ -500,7 +500,7 @@
     .rmap-legend li { display: flex; align-items: center; gap: 8px; }
     .rmap-legend i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; }
     .rmap-legend .l-ref { background: var(--green); box-shadow: 0 0 0 3px rgba(39,154,47,.25); }
-    .rmap-legend .l-oth { background: #d9b77e; border: 1.5px solid #7a5c32; width: 12px; height: 12px; }
+    .rmap-legend .l-oth { background: #161816; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #9aa29b; width: 12px; height: 12px; }
     .rmap-legend .l-hq { background: #161816; border: 2px solid var(--green); }
     .rmap-box { position: relative; height: 560px; background: #e9ece8; }
     .rmap-canvas { position: absolute; inset: 0; z-index: 0; }
@@ -807,7 +807,7 @@
         }).addTo(map);
         others = L.layerGroup().addTo(map);
         D.others.forEach(o => {
-          L.circleMarker([o[0], o[1]], { radius: 6, color: "#7a5c32", weight: 1.5, fillColor: "#d9b77e", fillOpacity: 1 })
+          L.circleMarker([o[0], o[1]], { radius: 6, color: "#ffffff", weight: 1.5, fillColor: "#161816", fillOpacity: 1 })
             .addTo(others).bindPopup('<div class="rpop rpop-txt"><div><strong>' + esc(o[2]) + '</strong></div></div>');
         });
         let current = null;
