@@ -237,6 +237,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/new-laser/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/ossemann-gartenbau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/paul-weynand/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/paul-weynand/"/>
@@ -557,6 +565,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/new-laser/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/ossemann-gartenbau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/paul-weynand/</loc>
     <lastmod>2026-12-22</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/paul-weynand/"/>
@@ -831,6 +847,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/new-laser/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/new-laser/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/new-laser/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/ossemann-gartenbau/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/ossemann-gartenbau/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/ossemann-gartenbau/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/paul-weynand/</loc>
