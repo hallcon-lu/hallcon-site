@@ -349,6 +349,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/schmitgen-reckinger/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/sebastian-post/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/sebastian-post/"/>
@@ -757,6 +765,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/schmitgen-reckinger/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/sebastian-post/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/sebastian-post/"/>
@@ -1135,6 +1151,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rupperath/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rupperath/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/schmitgen-reckinger/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/schmitgen-reckinger/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/schmitgen-reckinger/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/sebastian-post/</loc>
