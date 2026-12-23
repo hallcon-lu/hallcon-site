@@ -181,6 +181,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/eupen-metal/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/flakes-plastipak/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/flakes-plastipak/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/freilingen-bauhof/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/freilingen-bauhof/"/>
@@ -597,6 +605,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/eupen-metal/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/flakes-plastipak/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/flakes-plastipak/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/freilingen-bauhof/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/freilingen-bauhof/"/>
@@ -983,6 +999,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/eupen-metal/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/eupen-metal/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/eupen-metal/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/flakes-plastipak/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/flakes-plastipak/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/flakes-plastipak/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/freilingen-bauhof/</loc>
