@@ -285,6 +285,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/maschinenverleih-eifel/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/maecolux-questa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/maecolux-questa/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/new-laser/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/new-laser/"/>
@@ -685,6 +693,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/maschinenverleih-eifel/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/maecolux-questa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/maecolux-questa/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/manege/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/reithalle/"/>
@@ -1047,6 +1063,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/linden-chemie-hall-production/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/linden-chemie-production-hall/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/linden-chemie-produktionshalle/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/maecolux-questa/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/maecolux-questa/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/maecolux-questa/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/maschinenverleih-eifel/</loc>
