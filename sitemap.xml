@@ -189,6 +189,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/freilingen-bauhof/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/gewerbehalle-hutter/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/handwerker-hofe/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/handwerker-hofe/"/>
@@ -557,6 +565,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/freilingen-bauhof/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/gewerbehalle-hutter/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/handwerker-hofe/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/handwerker-hofe/"/>
@@ -895,6 +911,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/freilingen-bauhof/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/freilingen-bauhof/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/freilingen-bauhof/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/gewerbehalle-hutter/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/gewerbehalle-hutter/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/gewerbehalle-hutter/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/handwerker-hofe/</loc>
