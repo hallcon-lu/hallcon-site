@@ -125,6 +125,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/delka/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/drk-bad-munstereifel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/e-technik/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/e-technik/"/>
@@ -461,6 +469,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/delka/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/drk-bad-munstereifel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/e-technik/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/e-technik/"/>
@@ -767,6 +783,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/delka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/delka/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/delka/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/drk-bad-munstereifel/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/drk-bad-munstereifel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/drk-bad-munstereifel/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/e-technik/</loc>
