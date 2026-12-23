@@ -325,6 +325,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/reithalle/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/rupperath/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/sebastian-post/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/sebastian-post/"/>
@@ -709,6 +717,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rheindesign/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/rupperath/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/sebastian-post/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/sebastian-post/"/>
@@ -1063,6 +1079,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rheindesign/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rheindesign/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rheindesign/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/rupperath/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rupperath/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rupperath/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/sebastian-post/</loc>

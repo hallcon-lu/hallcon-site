@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freilingen Bauhof – Lagerhallen | Referenz HALLCON</title>
+  <meta name="description" content="Freilingen Bauhof – Lagerhallen, realisiert von HALLCON – Blankenheim, Deutschland (2026). 800 m², Spannweite 20 m. Stahlhalle, Lichtfirst, PIR Sandwichplatten">
+  <link rel="canonical" href="https://hall-con.com/reference/freilingen-bauhof/">
+  <link rel="alternate" hreflang="de" href="https://hall-con.com/reference/freilingen-bauhof/">
+  <link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/freilingen-bauhof/">
+  <link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/freilingen-bauhof/">
+  <link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/freilingen-bauhof/">
+  <meta property="og:title" content="Freilingen Bauhof – Lagerhallen | Referenz HALLCON">
+  <meta property="og:description" content="Freilingen Bauhof – Lagerhallen, realisiert von HALLCON – Blankenheim, Deutschland (2026). 800 m², Spannweite 20 m. Stahlhalle, Lichtfirst, PIR Sandwichplatten">
+  <meta property="og:image" content="https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-01.jpg">
+
+  <style>
+    :root {
+      --green: #279a2f;
+      --green-dark: #1f7d26;
+      --grey: #4c4c4c;
+      --ink: #161816;
+      --text: #555a55;
+      --light: #f3f5f2;
+      --line: #e2e6e1;
+      --wrap: min(1240px, 90%);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+      color: var(--ink);
+      background: #fff;
+      -webkit-font-smoothing: antialiased;
+    }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: var(--wrap); margin: 0 auto; }
+
+    /* =========================================================
+       EN-TÊTE — transparent sur la vidéo, blanc au défilement
+    ========================================================= */
+    .site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 50;
+      padding: 18px 0 10px;
+      transition: background .35s ease, padding .35s ease, box-shadow .35s ease;
+    }
+    /* fondu sombre sous l’en-tête pour rester lisible sur la vidéo */
+    .site-header::before {
+      content: ""; position: absolute; inset: 0 0 auto 0; height: 220px; z-index: -1; pointer-events: none;
+      background: linear-gradient(180deg, rgba(8,10,8,.62) 0%, rgba(8,10,8,.32) 55%, rgba(8,10,8,0) 100%);
+      transition: opacity .35s ease;
+    }
+    .site-header .wrap { display: flex; align-items: center; gap: 28px; }
+    .header-right { display: flex; align-items: center; gap: 16px; }
+    @media (min-width: 981px) {
+      /* logo au centre, menu en dessous, langues + devis à droite */
+      .site-header .wrap {
+        display: grid; grid-template-columns: 1fr auto 1fr; grid-template-areas: "left logo right" "nav nav nav";
+        row-gap: 12px; column-gap: 28px;
+      }
+      .site-header .logo { grid-area: logo; width: 160px; height: 64px; }
+      .site-header .main-nav { grid-area: nav; justify-self: center; margin: 0; }
+      .site-header .header-right { grid-area: right; justify-self: end; }
+      .site-header .main-nav a { text-shadow: 0 1px 8px rgba(0,0,0,.35); }
+      /* au défilement (et sur les pages sans vidéo) : une seule ligne compacte */
+      .site-header.is-solid .wrap { grid-template-columns: auto 1fr auto; grid-template-areas: "logo nav right"; }
+      .site-header.is-solid .logo { width: 124px; height: 50px; }
+      .site-header.is-solid .main-nav { justify-self: end; }
+      .site-header.is-solid .main-nav a { text-shadow: none; }
+    }
+    .header-social { display: none; }
+    @media (min-width: 981px) {
+      .site-header .header-social { grid-area: left; justify-self: start; display: flex; gap: 8px; }
+      .header-social a { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 50%; border: 1px solid rgba(255,255,255,.4); transition: background .25s, border-color .25s; }
+      .header-social svg { width: 17px; height: 17px; fill: #fff; }
+      .header-social a:hover { background: var(--green); border-color: var(--green); }
+      .site-header.is-solid .header-social { display: none; }
+    }
+    .site-header.is-solid { padding: 12px 0; background: #fff; box-shadow: 0 6px 24px rgba(0,0,0,.08); }
+    .site-header.is-solid::before, .site-header.menu-open::before { opacity: 0; }
+
+    .logo { flex-shrink: 0; position: relative; width: 124px; height: 50px; }
+    .logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity .3s ease; }
+    .logo .logo-dark { opacity: 0; }
+    .is-solid .logo .logo-light { opacity: 0; }
+    .is-solid .logo .logo-dark { opacity: 1; }
+
+    .main-nav { margin-left: auto; }
+    .main-nav ul { display: flex; gap: 30px; list-style: none; }
+    .main-nav a { color: #fff; font-size: 15px; font-weight: 600; transition: color .25s ease; }
+    .main-nav a:hover { color: #7fd786; }
+    .is-solid .main-nav a { color: var(--ink); }
+    .is-solid .main-nav a:hover { color: var(--green); }
+
+    .lang { display: flex; gap: 4px; }
+    .lang a, .lang span {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 34px; height: 30px; border-radius: 6px;
+      font-size: 12px; font-weight: 700; color: #fff;
+      border: 1px solid rgba(255,255,255,.35);
+    }
+    .lang span { background: var(--green); border-color: var(--green); }
+    .is-solid .lang a { color: var(--ink); border-color: var(--line); }
+
+    .header-cta {
+      display: inline-flex; align-items: center; padding: 12px 20px; border-radius: 6px;
+      background: #fff; color: var(--ink); font-size: 14px; font-weight: 700;
+      transition: background .25s ease, color .25s ease;
+    }
+    .header-cta:hover { background: var(--green); color: #fff; }
+    .is-solid .header-cta { background: var(--green); color: #fff; }
+    .is-solid .header-cta:hover { background: var(--green-dark); }
+
+    .burger { display: none; margin-left: auto; width: 44px; height: 44px; border: 0; border-radius: 6px; background: rgba(255,255,255,.14); cursor: pointer; }
+    .burger span, .burger span::before, .burger span::after { display: block; width: 20px; height: 2px; margin: 0 auto; background: #fff; position: relative; transition: transform .3s ease, background .3s ease; }
+    .burger span::before, .burger span::after { content: ""; position: absolute; left: 0; }
+    .burger span::before { top: -6px; }
+    .burger span::after { top: 6px; }
+    .is-solid .burger { background: var(--light); }
+    .is-solid .burger span, .is-solid .burger span::before, .is-solid .burger span::after { background: var(--ink); }
+
+    /* =========================================================
+       VIDÉO PLEIN ÉCRAN
+    ========================================================= */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      min-height: 100svh;
+      display: flex;
+      align-items: flex-end;
+      color: #fff;
+      overflow: hidden;
+      background: #1b1d1b url("/assets/hero/hallcon-hero.jpg") center / cover no-repeat;
+    }
+    .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .hero::after {
+      content: ""; position: absolute; inset: 0;
+      background:
+        linear-gradient(90deg, rgba(10,12,10,.55) 0%, rgba(10,12,10,.15) 55%, rgba(10,12,10,.35) 100%),
+        linear-gradient(180deg, rgba(10,12,10,.5) 0%, rgba(10,12,10,.2) 30%, rgba(10,12,10,.35) 55%, rgba(10,12,10,.85) 100%);
+    }
+    .hero-inner {
+      position: relative; z-index: 2;
+      display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 60px; align-items: end;
+      padding: 0 0 90px;
+    }
+    .hero-kicker {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 22px;
+      color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .32em; text-transform: uppercase;
+      text-shadow: 0 1px 12px rgba(0,0,0,.5);
+    }
+    .hero-kicker::before { content: ""; width: 54px; height: 2px; background: #5fd068; }
+    .hero h1 {
+      font-size: clamp(44px, 6.4vw, 92px); font-weight: 800; line-height: .98; letter-spacing: -.045em;
+    }
+    .hero h1 span { color: #8fe596; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 17px 26px; border-radius: 6px;
+      font-size: 15px; font-weight: 700;
+      transition: background .25s ease, color .25s ease, border-color .25s ease, gap .25s ease, transform .25s ease;
+    }
+    .btn::after { content: "→"; font-size: 17px; }
+    .btn:hover { gap: 14px; }
+    .btn-green { background: var(--green); color: #fff; border: 1px solid var(--green); }
+    .btn-green:hover { background: var(--green-dark); border-color: var(--green-dark); }
+    .btn-white { background: rgba(255,255,255,.08); color: #fff; border: 1px solid rgba(255,255,255,.75); backdrop-filter: blur(6px); }
+    .btn-white:hover { background: #fff; color: var(--ink); }
+
+    .hero-side p { font-size: clamp(17px, 1.45vw, 21px); line-height: 1.6; color: #fff; text-shadow: 0 1px 14px rgba(0,0,0,.55); }
+    .hero h1, .hero-checks li { text-shadow: 0 2px 20px rgba(0,0,0,.35); }
+    .hero-checks { list-style: none; display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 26px; }
+    .hero-checks li { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; }
+    .hero-checks li::before {
+      content: "✓"; display: inline-flex; align-items: center; justify-content: center;
+      width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--green);
+      font-size: 13px; font-weight: 800;
+    }
+
+    .scroll-cue {
+      position: absolute; z-index: 2; left: 50%; bottom: 22px; transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,.7); font-size: 11px; letter-spacing: .25em; text-transform: uppercase;
+    }
+    .scroll-cue::after { content: ""; width: 1px; height: 34px; background: linear-gradient(#fff, transparent); animation: cue 1.8s ease-in-out infinite; }
+    @keyframes cue { 0% { transform: scaleY(0); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } 51% { transform-origin: bottom; } 100% { transform: scaleY(0); transform-origin: bottom; } }
+
+    .video-toggle {
+      position: absolute; z-index: 3; right: 5%; bottom: 26px;
+      width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.5);
+      background: rgba(0,0,0,.25); color: #fff; font-size: 13px; cursor: pointer;
+    }
+
+    /* Apparition au défilement */
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity .8s ease, transform .8s ease; }
+    .reveal.is-in { opacity: 1; transform: none; }
+    .hero .reveal { transition-duration: 1s; }
+    .hero .reveal:nth-child(2) { transition-delay: .15s; }
+
+    /* =========================================================
+       PROJEKTIEREN · PLANEN · BAUEN
+    ========================================================= */
+    .steps { padding: 120px 0; }
+    .section-kicker {
+      display: flex; align-items: center; gap: 16px; margin-bottom: 18px;
+      color: var(--green); font-size: 12px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase;
+    }
+    .section-kicker::before { content: ""; width: 44px; height: 2px; background: currentColor; }
+    .section-title { font-size: clamp(36px, 4.4vw, 62px); font-weight: 800; line-height: 1.02; letter-spacing: -.04em; margin-bottom: 60px; }
+    .steps-list { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+    .step { position: relative; padding: 34px 32px 38px; background: var(--light); border-radius: 10px; overflow: hidden; }
+    .step::before { content: ""; position: absolute; left: 0; top: 0; width: 100%; height: 4px; background: var(--green); transform: scaleX(.18); transform-origin: left; transition: transform .5s ease; }
+    .step:hover::before { transform: scaleX(1); }
+    .step-num { display: block; margin-bottom: 40px; color: var(--green); font-size: 54px; font-weight: 800; letter-spacing: -.04em; line-height: 1; }
+    .step h3 { font-size: 26px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 12px; }
+    .step p { color: var(--text); font-size: 16px; line-height: 1.7; }
+    .steps-list .step:nth-child(2) { transition-delay: .1s; }
+    .steps-list .step:nth-child(3) { transition-delay: .2s; }
+
+    /* =========================================================
+       APPEL FINAL
+    ========================================================= */
+    .cta {
+      position: relative; padding: 110px 0; color: #fff; overflow: hidden;
+      background: #1b1d1b url("/assets/hero/hallcon-hero.jpg") center / cover no-repeat;
+    }
+    .cta::before { content: ""; position: absolute; inset: 0; background: rgba(14,16,14,.82); }
+    .cta .wrap { position: relative; display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; }
+    .cta .section-kicker { color: #8fe596; }
+    .cta h2 { font-size: clamp(36px, 4.6vw, 64px); font-weight: 800; line-height: 1.02; letter-spacing: -.04em; margin-bottom: 14px; }
+    .cta p { color: rgba(255,255,255,.8); font-size: 18px; line-height: 1.6; }
+
+    /* =========================================================
+       PIED DE PAGE
+    ========================================================= */
+    .site-footer { padding: 70px 0 30px; background: #111311; color: rgba(255,255,255,.65); font-size: 14px; }
+    .ft-top { display: grid; grid-template-columns: 1.3fr 1.2fr 1fr .9fr; gap: 40px; padding-bottom: 44px; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .ft-brand img { width: 130px; height: auto; margin-bottom: 16px; }
+    .ft-brand p { max-width: 260px; line-height: 1.6; }
+    .ft-col h3 { color: #fff; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
+    .ft-contact, .ft-nav { list-style: none; display: grid; gap: 12px; }
+    .ft-contact a { display: flex; gap: 12px; align-items: flex-start; color: rgba(255,255,255,.8); line-height: 1.5; }
+    .ft-contact svg { width: 17px; height: 17px; fill: var(--green); flex: none; margin-top: 2px; }
+    .ft-contact a:hover, .ft-nav a:hover { color: #fff; }
+    .ft-nav a { color: rgba(255,255,255,.8); }
+    .ft-social { display: flex; gap: 10px; }
+    .ft-social a { display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255,255,255,.25); transition: background .2s, border-color .2s; }
+    .ft-social svg { width: 19px; height: 19px; fill: #fff; }
+    .ft-social a:hover { background: var(--green); border-color: var(--green); }
+    .ft-bottom { display: flex; justify-content: space-between; align-items: center; gap: 18px; flex-wrap: wrap; padding-top: 24px; font-size: 13px; }
+    .footer-links { display: flex; gap: 22px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; }
+    @media (max-width: 900px) { .ft-top { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 560px) { .ft-top { grid-template-columns: 1fr; gap: 30px; } .site-footer { padding-top: 50px; } }
+
+
+    /* =========================================================
+       TABLETTE ET MOBILE
+    ========================================================= */
+    @media (max-width: 1100px) {
+      .main-nav ul { gap: 20px; }
+      .main-nav a { font-size: 14px; }
+    }
+    @media (max-width: 980px) {
+      .burger { display: block; }
+      .main-nav, .header-cta { display: none; }
+      .lang { margin-left: 0; }
+      .site-header.menu-open { background: #fff; padding: 10px 0; }
+      .header-right { margin-left: auto; }
+      .burger { margin-left: 0; }
+      .menu-open .logo .logo-light { opacity: 0; }
+      .menu-open .logo .logo-dark { opacity: 1; }
+      .menu-open .lang a { color: var(--ink); border-color: var(--line); }
+      .menu-open .burger { background: var(--light); }
+      .menu-open .burger span { background: transparent; }
+      .menu-open .burger span::before { background: var(--ink); transform: translateY(6px) rotate(45deg); }
+      .menu-open .burger span::after { background: var(--ink); transform: translateY(-6px) rotate(-45deg); }
+      .menu-open .main-nav {
+        display: block; position: absolute; left: 0; right: 0; top: 100%;
+        background: #fff; padding: 10px 5% 26px; box-shadow: 0 16px 30px rgba(0,0,0,.12);
+      }
+      .menu-open .main-nav ul { flex-direction: column; gap: 0; }
+      .menu-open .main-nav a { display: block; padding: 15px 0; border-bottom: 1px solid var(--line); color: var(--ink); font-size: 17px; }
+      .menu-open .main-nav .mobile-cta { display: flex; justify-content: center; margin-top: 20px; padding: 16px; border: 0; border-radius: 6px; background: var(--green); color: #fff; }
+      .hero-inner { grid-template-columns: 1fr; gap: 26px; padding-bottom: 96px; }
+      .steps-list { grid-template-columns: 1fr; }
+    }
+    .main-nav .mobile-cta-item { display: none; }
+    @media (max-width: 980px) { .menu-open .main-nav .mobile-cta-item { display: block; } }
+
+    @media (max-width: 640px) {
+      .site-header { padding: 10px 0; }
+      .site-header .wrap { width: 94%; gap: 12px; }
+      .logo { width: 104px; height: 42px; }
+      .hero h1 { font-size: 44px; }
+      .hero-kicker { font-size: 11px; letter-spacing: .24em; margin-bottom: 16px; }
+      .hero-kicker::before { width: 34px; }
+      .hero-side p { font-size: 16px; }
+      .hero-checks { gap: 10px 18px; margin-top: 18px; }
+      .hero-checks li { font-size: 14px; }
+      .hero-buttons { margin-top: 26px; flex-direction: column; align-items: stretch; }
+      .btn { justify-content: center; }
+      .scroll-cue { display: none; }
+      .video-toggle { bottom: 16px; }
+      .steps { padding: 72px 0; }
+      .section-title { margin-bottom: 36px; }
+      .step { padding: 26px 24px 30px; }
+      .step-num { font-size: 42px; margin-bottom: 24px; }
+      .cta { padding: 72px 0; }
+      .cta .wrap { flex-direction: column; align-items: stretch; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .scroll-cue::after { animation: none; }
+    }
+
+    /* =========================================================
+       PAGE VIDÉOS
+    ========================================================= */
+    .page-head { padding: 170px 0 60px; background: var(--light); }
+    .page-head h1 { font-size: clamp(40px, 5.4vw, 76px); font-weight: 800; line-height: 1; letter-spacing: -.045em; margin-bottom: 18px; }
+    .page-head p { max-width: 680px; color: var(--text); font-size: 19px; line-height: 1.6; }
+    .videos { padding: 70px 0 110px; }
+    .video-card { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 50px; align-items: center; }
+    .video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 10px; overflow: hidden; background: #111; box-shadow: 0 24px 50px rgba(0,0,0,.18); }
+    .video-frame video { width: 100%; height: 100%; object-fit: cover; }
+    .video-card h2 { font-size: clamp(26px, 2.6vw, 36px); font-weight: 800; letter-spacing: -.03em; line-height: 1.15; margin-bottom: 14px; }
+    .video-card p { color: var(--text); font-size: 16px; line-height: 1.7; margin-bottom: 26px; }
+    .video-card + .video-card { margin-top: 90px; padding-top: 90px; border-top: 1px solid rgba(0,0,0,.08); }
+    .video-card:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
+    .video-card:nth-child(even) .video-frame { order: 2; }
+    .video-meta { font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin-bottom: 10px; }
+    .video-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+    .video-ref { font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--green); padding-bottom: 2px; }
+    .video-ref:hover { color: var(--green); }
+    @media (max-width: 980px) { .video-card { grid-template-columns: 1fr; gap: 26px; } .video-card:nth-child(even) { grid-template-columns: 1fr; } .video-card:nth-child(even) .video-frame { order: 0; } .video-card + .video-card { margin-top: 60px; padding-top: 60px; } }
+    @media (max-width: 640px) { .page-head { padding: 120px 0 40px; } .page-head p { font-size: 16px; } .videos { padding: 40px 0 70px; } }
+
+    /* =========================================================
+       PAGE RÉFÉRENCES
+    ========================================================= */
+    .refs { padding: 50px 0 110px; }
+    .ref-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px 16px; margin-bottom: 44px; padding-bottom: 30px; border-bottom: 1px solid var(--line); }
+    .ref-select { display: flex; flex-direction: column; gap: 7px; min-width: 200px; }
+    .ref-select span { color: var(--text); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .ref-select select {
+      height: 50px; padding: 0 44px 0 16px; border: 1px solid #cfd5ce; border-radius: 6px; background: #fff;
+      color: var(--ink); font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+      appearance: none; -webkit-appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%23279a2f' stroke-width='2' fill='none'/%3E%3C/svg%3E");
+      background-repeat: no-repeat; background-position: right 16px center;
+      transition: border-color .2s ease, box-shadow .2s ease;
+    }
+    .ref-select select:hover { border-color: var(--green); }
+    .ref-select select:focus { outline: none; border-color: var(--green); box-shadow: 0 0 0 3px rgba(39,154,47,.18); }
+    .ref-select select.is-set { border-color: var(--green); background-color: #eef7ee; }
+    .ref-reset { height: 50px; padding: 0 18px; border: 0; background: none; color: var(--green-dark); font: inherit; font-size: 14px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+    .ref-count { margin-left: auto; align-self: center; color: var(--text); font-size: 14px; }
+    .ref-empty { padding: 40px 0; color: var(--text); font-size: 17px; }
+
+    .ref-list { display: flex; flex-direction: column; gap: 28px; }
+    .ref-card { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); background: var(--light); border-radius: 10px; overflow: hidden; }
+    .ref-card[hidden] { display: none; }
+    .ref-card:nth-child(even of :not([hidden])) .ref-media { order: 2; }
+    .ref-media { position: relative; display: block; min-height: 380px; overflow: hidden; background: #dfe3de; }
+    .ref-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .7s ease; }
+    .ref-card:hover .ref-media img { transform: scale(1.04); }
+    .ref-year { position: absolute; top: 18px; left: 18px; padding: 7px 12px; border-radius: 30px; background: rgba(17,19,17,.7); color: #fff; font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+    .ref-body { display: flex; flex-direction: column; justify-content: center; padding: 44px 46px; }
+    .ref-body h2 { margin-bottom: 12px; font-size: clamp(26px, 2.6vw, 38px); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; text-transform: uppercase; }
+    .ref-place { display: flex; align-items: center; gap: 10px; margin-bottom: 26px; color: var(--text); font-size: 16px; }
+    .ref-place::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
+    .ref-facts { display: grid; grid-template-columns: auto 1fr; gap: 10px 24px; margin-bottom: 28px; padding-top: 20px; border-top: 1px solid #d9ded8; }
+    .ref-facts dt { color: #7c837b; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; padding-top: 3px; }
+    .ref-facts dd { font-size: 15px; font-weight: 600; }
+    .ref-link { display: inline-flex; align-items: center; gap: 10px; color: var(--green-dark); font-size: 15px; font-weight: 700; transition: gap .25s ease; }
+    .ref-link::after { content: "→"; }
+    .ref-link:hover { gap: 14px; }
+
+    @media (max-width: 980px) {
+      .ref-card { grid-template-columns: 1fr; }
+      .ref-card .ref-media, .ref-card:nth-child(even of :not([hidden])) .ref-media { order: 0; min-height: 0; aspect-ratio: 16 / 10; }
+      .ref-body { padding: 30px 28px 34px; }
+    }
+    @media (max-width: 640px) {
+      .ref-filters { flex-direction: column; align-items: stretch; }
+      .ref-select { min-width: 0; }
+      .ref-count { margin-left: 0; }
+      .ref-body { padding: 24px 22px 28px; }
+      .ref-body h2 { font-size: 26px; }
+    }
+    /* =========================================================
+       THÈME GRIS FONCÉ — pages Références et fiches projet
+    ========================================================= */
+    body.theme-dark { background: #3b3f3c; }
+    body.theme-dark main {
+      --ink: #f1f4f0; --text: #b7c0b8; --light: #4a4f4b; --line: rgba(255,255,255,.12); --green-dark: #7fd786;
+      background: #3b3f3c; color: var(--ink);
+    }
+    body.theme-dark .section-kicker { color: #7fd786; }
+    body.theme-dark .ref-select select { background-color: #4a4f4b; border-color: rgba(255,255,255,.2); color: #f1f4f0; }
+    body.theme-dark .ref-select select option { background: #4a4f4b; color: #f1f4f0; }
+    body.theme-dark .ref-select select.is-set { background-color: #3d5a40; border-color: var(--green); }
+    body.theme-dark .ref-facts { border-top-color: rgba(255,255,255,.12); }
+    body.theme-dark .ref-facts dt { color: #8f998f; }
+    body.theme-dark .ref-media { background: #2e322f; }
+    body.theme-dark .rd-gallery button { background: #2e322f; }
+    /* fiche descriptive et en-tête de la carte : restent en blanc */
+    body.theme-dark .ref-card { background: #fff; }
+    body.theme-dark .ref-body, body.theme-dark .rd-facts dl, body.theme-dark .rmap { --ink: #161816; --text: #555a55; --light: #f3f5f2; --line: #e2e6e1; --green-dark: #1f7d26; color: var(--ink); }
+    body.theme-dark .ref-body { background: #fff; }
+    body.theme-dark .ref-body .ref-facts { border-top-color: #d9ded8; }
+    body.theme-dark .ref-body .ref-facts dt { color: #7c837b; }
+    body.theme-dark .rd-facts dl { background: #fff; box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+    body.theme-dark .rmap { background: #fff; }
+    body.theme-dark .rmap .section-kicker { color: var(--green); }
+    body.theme-dark .rmap .ref-select select { background-color: #fff; border-color: #cfd5ce; color: #161816; }
+    body.theme-dark .rmap .ref-select select option { background: #fff; color: #161816; }
+    body.theme-dark .rmap .ref-select select.is-set { background-color: #eef7ee; border-color: var(--green); }
+    body.theme-dark .rmap-legend .l-hq { border-color: var(--green); }
+    body.theme-dark .rmap-box { background: #2e322f; }
+    body.theme-dark .rmap .leaflet-popup-content-wrapper, body.theme-dark .rmap .leaflet-popup-tip { background: #fff; }
+    body.theme-dark .rpop { --ink: #161816; --text: #555a55; color: #161816; }
+    body.theme-dark .rmap-reset { color: #161816; }
+    body.theme-dark .rmap-fs svg { stroke: #161816; }
+
+  </style>
+
+  <style>
+    .rd-hero { position: relative; min-height: 78vh; display: flex; align-items: flex-end; color: #fff; background: #1b1d1b center / cover no-repeat; }
+    .rd-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,12,10,.55) 0%, rgba(10,12,10,.15) 35%, rgba(10,12,10,.8) 100%); }
+    .rd-hero .wrap { position: relative; padding: 150px 0 130px; }
+    .rd-crumbs { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; font-weight: 600; color: rgba(255,255,255,.75); margin-bottom: 26px; }
+    .rd-crumbs a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.5); }
+    .rd-crumbs a:hover { border-color: #fff; }
+    .rd-hero .section-kicker { color: #8fe596; }
+    .rd-hero h1 { font-size: clamp(44px, 7vw, 104px); font-weight: 800; line-height: .95; letter-spacing: -.05em; margin-bottom: 18px; }
+    .rd-hero .rd-sub { font-size: 19px; color: rgba(255,255,255,.85); }
+    .rd-facts { position: relative; margin-top: -70px; z-index: 2; }
+    .rd-facts dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); background: #fff; border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,.12); overflow: hidden; }
+    .rd-facts div { min-width: 0; padding: 26px 26px 24px; border-right: 1px solid var(--line); }
+    .rd-facts div:last-child { border-right: 0; }
+    .rd-facts dt { font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin-bottom: 8px; }
+    .rd-facts dd { font-size: 19px; font-weight: 700; color: var(--ink); line-height: 1.25; hyphens: auto; -webkit-hyphens: auto; overflow-wrap: break-word; }
+    .rd-section { padding: 100px 0 0; }
+    .rd-section h2 { font-size: clamp(30px, 3.4vw, 46px); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; margin-bottom: 34px; }
+    .rd-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .rd-gallery button { position: relative; display: block; padding: 0; border: 0; border-radius: 10px; overflow: hidden; cursor: zoom-in; aspect-ratio: 4 / 3; background: #e9ece8; }
+    .rd-gallery button:first-child { grid-column: span 2; grid-row: span 2; aspect-ratio: auto; }
+    .rd-gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+    .rd-gallery button:hover img { transform: scale(1.04); }
+    .rd-video { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #111; box-shadow: 0 24px 50px rgba(0,0,0,.18); }
+    .rd-video + .rd-video { margin-top: 24px; }
+    .rd-video video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .rd-nav { padding: 100px 0 110px; }
+    .rd-nav .wrap { display: grid; grid-template-columns: 1fr auto 1fr; gap: 24px; align-items: center; }
+    .rd-pn { display: flex; align-items: center; gap: 18px; text-decoration: none; color: var(--ink); }
+    .rd-pn img { width: 120px; height: 84px; object-fit: cover; border-radius: 8px; flex: none; }
+    .rd-pn small { display: block; font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--green); margin-bottom: 4px; }
+    .rd-pn strong { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
+    .rd-pn:hover strong { color: var(--green); }
+    .rd-pn.next { justify-content: flex-end; text-align: right; }
+    .rd-all { font-weight: 700; color: var(--ink); text-decoration: none; border-bottom: 2px solid var(--green); padding-bottom: 2px; white-space: nowrap; }
+    .rd-all:hover { color: var(--green); }
+    .lb { position: fixed; inset: 0; z-index: 200; background: rgba(8,9,8,.94); display: none; align-items: center; justify-content: center; }
+    .lb.is-open { display: flex; }
+    .lb img { max-width: 92vw; max-height: 86vh; object-fit: contain; border-radius: 6px; }
+    .lb button { position: absolute; border: 0; background: rgba(255,255,255,.12); color: #fff; width: 54px; height: 54px; border-radius: 50%; font-size: 26px; cursor: pointer; }
+    .lb button:hover { background: var(--green); }
+    .lb .lb-close { top: 22px; right: 22px; }
+    .lb .lb-prev { left: 22px; top: 50%; transform: translateY(-50%); }
+    .lb .lb-next { right: 22px; top: 50%; transform: translateY(-50%); }
+    .lb .lb-count { position: absolute; bottom: 22px; left: 0; right: 0; text-align: center; color: rgba(255,255,255,.7); font-size: 14px; }
+    @media (max-width: 900px) {
+      .rd-facts div { border-right: 0; border-bottom: 1px solid var(--line); }
+      .rd-gallery { grid-template-columns: repeat(2, 1fr); }
+      .rd-nav .wrap { grid-template-columns: 1fr 1fr; }
+      .rd-all { grid-column: 1 / -1; grid-row: 1; justify-self: center; }
+      .rd-pn img { width: 80px; height: 60px; }
+      .rd-pn strong { font-size: 16px; }
+    }
+    @media (max-width: 640px) {
+      .rd-hero { min-height: 70vh; }
+      .rd-hero .wrap { padding: 130px 0 100px; }
+      .rd-facts { margin-top: -50px; }
+      .rd-facts div { padding: 18px 20px; }
+      .rd-section { padding-top: 70px; }
+      .rd-gallery { gap: 8px; }
+      .rd-gallery button:first-child { grid-column: span 2; grid-row: auto; aspect-ratio: 4 / 3; }
+      .rd-nav { padding: 70px 0 80px; }
+      .rd-pn { flex-direction: column; align-items: flex-start; gap: 10px; }
+      .rd-pn.next { align-items: flex-end; }
+    }
+  </style>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "Freilingen Bauhof", "headline": "Freilingen Bauhof – Lagerhallen", "inLanguage": "de", "url": "https://hall-con.com/reference/freilingen-bauhof/", "description": "Stahlhalle / Lichtfirst / PIR Sandwichplatten", "keywords": "Stahlhalle, Lichtfirst, PIR Sandwichplatten", "genre": "Lagerhallen", "image": ["https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-01.jpg", "https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-02.jpg", "https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-03.jpg", "https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-04.jpg", "https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-05.jpg", "https://hall-con.com/assets/references/freilingen-bauhof/freilingen-bauhof-06.jpg"], "creator": {"@type": "Organization", "name": "HALLCON", "url": "https://hall-con.com/", "telephone": "+352 27 40 88 88", "email": "info@hall-con.com"}, "dateCreated": "2026", "locationCreated": {"@type": "Place", "name": "Blankenheim 53945 (D)"}}</script>
+
+  <style>
+    .rmap { padding: 110px 0 0; background: #fff; }
+    .rmap-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 30px; flex-wrap: wrap; margin-bottom: 34px; }
+    .rmap-head .section-title { margin-bottom: 14px; }
+    .rmap-head p.rmap-text { max-width: 640px; color: var(--text); font-size: 17px; line-height: 1.65; }
+    .rmap-legend { display: flex; flex-wrap: wrap; gap: 10px 22px; list-style: none; font-size: 14px; font-weight: 600; color: var(--ink); }
+    .rmap-legend li { display: flex; align-items: center; gap: 8px; }
+    .rmap-legend i { display: inline-block; width: 14px; height: 14px; border-radius: 50%; }
+    .rmap-legend .l-ref { background: var(--green); box-shadow: 0 0 0 3px rgba(39,154,47,.25); }
+    .rmap-legend .l-oth { background: #161816; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #9aa29b; width: 12px; height: 12px; }
+    .rmap-legend .l-hq { background: #161816; border: 2px solid var(--green); }
+    .rmap-box { position: relative; height: 560px; background: #e9ece8; }
+    .rmap-canvas { position: absolute; inset: 0; z-index: 0; }
+    .rmap .leaflet-tile-pane { filter: grayscale(.85) contrast(.95) brightness(1.04); }
+    .rmap-reset { border: 0; background: #fff; color: var(--ink); font: inherit; font-size: 14px; font-weight: 700; padding: 10px 16px; border-radius: 8px; box-shadow: 0 6px 18px rgba(0,0,0,.15); cursor: pointer; }
+    .rmap-reset:hover { color: var(--green); }
+    .rmap-tools { position: absolute; z-index: 500; top: 16px; right: 16px; display: flex; gap: 8px; }
+    .rmap-fs { width: 42px; height: 42px; border: 0; border-radius: 8px; background: #fff; box-shadow: 0 6px 18px rgba(0,0,0,.15); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; }
+    .rmap-fs svg { width: 22px; height: 22px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+    .rmap-fs:hover svg { stroke: var(--green); }
+    .rmap-fs .i-close, .rmap-box.is-full .rmap-fs .i-open { display: none; }
+    .rmap-box.is-full .rmap-fs .i-close { display: block; }
+    .rmap-box.is-full { position: fixed; inset: 0; z-index: 1000; height: auto; }
+    body.rmap-locked { overflow: hidden; }
+    .rpin { width: 22px; height: 22px; border-radius: 50%; background: var(--green); border: 3px solid #fff; box-shadow: 0 0 0 4px rgba(39,154,47,.28), 0 4px 10px rgba(0,0,0,.3); transition: transform .2s; }
+    .rpin:hover, .rpin.is-current { transform: scale(1.3); }
+    .rpin.is-current { background: #161816; box-shadow: 0 0 0 5px rgba(39,154,47,.6), 0 4px 10px rgba(0,0,0,.3); }
+    .rhq { width: 34px; height: 34px; border-radius: 50%; background: #161816; border: 3px solid var(--green); box-shadow: 0 4px 12px rgba(0,0,0,.35); display: flex; align-items: center; justify-content: center; }
+    .rhq span { display: block; width: 20px; height: 16px; background: url("/assets/logo/hallcon-icon-light.png") center / contain no-repeat; }
+    .rmap .leaflet-popup-content-wrapper { border-radius: 12px; padding: 0; overflow: hidden; }
+    .rmap .leaflet-popup-content { margin: 0; width: 250px !important; font-family: inherit; }
+    .rpop img { display: block; width: 100%; height: 140px; object-fit: cover; }
+    .rpop div { padding: 14px 16px 16px; }
+    .rpop small { display: block; color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 4px; }
+    .rpop strong { display: block; font-size: 18px; font-weight: 800; color: var(--ink); letter-spacing: -.02em; margin-bottom: 10px; }
+    .rpop a { display: inline-block; background: var(--green); color: #fff !important; font-size: 14px; font-weight: 700; text-decoration: none; padding: 9px 14px; border-radius: 6px; }
+    .rpop a:hover { background: var(--green-dark); }
+    .rpop.rpop-txt div { padding: 12px 14px; }
+    .rpop.rpop-txt strong { font-size: 15px; margin: 0; }
+    .rmap-filters { margin-bottom: 26px; }
+    .rmap-none { margin: -10px 0 20px; color: var(--text); font-weight: 600; }
+    @media (max-width: 640px) { .rmap { padding-top: 70px; } .rmap-box { height: 460px; } .rmap-filters .ref-select { min-width: 0; flex: 1 1 100%; } }
+  </style>
+</head>
+
+<body class="theme-dark">
+
+  <header class="site-header" id="site-header">
+    <div class="wrap">
+      <div class="header-social">
+        <a href="https://www.facebook.com/Hallconsarl" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.93.26-1.56 1.6-1.56h1.7V4.1a23 23 0 0 0-2.5-.13c-2.47 0-4.16 1.5-4.16 4.27v2.4H7.3v3.2h2.84V22z"/></svg></a>
+        <a href="https://www.instagram.com/hallcon_sarl/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 8c-.06-1.3-.35-2.45-1.3-3.4S18.5 3.36 17.2 3.3C15.9 3.2 8.1 3.2 6.8 3.3c-1.3.06-2.45.35-3.4 1.3S2.16 6.7 2.1 8c-.08 1.3-.08 9.1 0 10.4.06 1.3.35 2.45 1.3 3.4s2.1 1.24 3.4 1.3c1.3.08 9.1.08 10.4 0 1.3-.06 2.45-.35 3.4-1.3s1.24-2.1 1.3-3.4c.08-1.3.08-9.1 0-10.4zM19.9 19.6a3.3 3.3 0 0 1-1.85 1.85c-1.28.5-4.32.39-5.73.39s-4.46.11-5.73-.39a3.3 3.3 0 0 1-1.85-1.85c-.5-1.28-.39-4.32-.39-5.73s-.11-4.46.39-5.73A3.3 3.3 0 0 1 6.6 6.3c1.28-.5 4.32-.39 5.73-.39s4.46-.11 5.73.39a3.3 3.3 0 0 1 1.85 1.85c.5 1.28.39 4.32.39 5.73s.11 4.46-.39 5.73z" transform="translate(-.3 -1.6)"/></svg></a>
+      </div>
+      <a class="logo" href="/" aria-label="HALLCON">
+        <img class="logo-light" src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON">
+        <img class="logo-dark" src="/assets/logo/hallcon-logo-header.png" alt="">
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation">
+        <ul>
+          <li><a href="/referenzen/">Referenzen</a></li><li><a href="/videos/">Videos</a></li><li><a href="/uber-uns/">Über uns</a></li><li><a href="/kontakt/">Kontakt</a></li>
+          <li class="mobile-cta-item"><a class="mobile-cta" href="/kontakt/">Projekt anfragen</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="lang" aria-label="Sprache / Langue / Language"><span aria-current="true">DE</span><a href="/fr/reference/freilingen-bauhof/" hreflang="fr" lang="fr">FR</a><a href="/en/reference/freilingen-bauhof/" hreflang="en" lang="en">EN</a></div>
+        <a class="header-cta" href="/kontakt/">Projekt anfragen</a>
+      </div>
+
+      <button class="burger" id="burger" type="button" aria-label="Menü" aria-expanded="false" aria-controls="main-nav"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="rd-hero" style="background-image:url('/assets/references/freilingen-bauhof/freilingen-bauhof-01.jpg')">
+      <div class="wrap">
+        <nav class="rd-crumbs reveal" aria-label="breadcrumb"><a href="/referenzen/">Referenzen</a><span aria-hidden="true">›</span><span>Freilingen Bauhof</span></nav>
+        <p class="section-kicker reveal">Lagerhallen</p>
+        <h1 class="reveal">Freilingen Bauhof</h1>
+        <p class="rd-sub reveal">Blankenheim, Deutschland · 2026</p>
+      </div>
+    </section>
+
+    <section class="rd-facts">
+      <div class="wrap">
+        <dl class="reveal"><div><dt>Ort</dt><dd>Blankenheim, Deutschland</dd></div><div><dt>Baujahr</dt><dd>2026</dd></div><div><dt>Fläche</dt><dd>800 m²</dd></div><div><dt>Spannweite</dt><dd>20 m</dd></div><div><dt>Tragwerk</dt><dd>Stahl</dd></div><div><dt>Dach</dt><dd>Satteldach</dd></div><div><dt>Fassade</dt><dd>Sandwichpaneele</dd></div></dl>
+      </div>
+    </section>
+
+    <section class="rd-section">
+      <div class="wrap">
+        <h2 class="reveal">Das Projekt in Bildern</h2>
+        <div class="rd-gallery">
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-01.jpg" aria-label="Foto 1"><img src="/assets/lot-2/-assets-references-freilingen-bauhof-freilingen-bauhof-01.jpg" alt="Freilingen Bauhof – Lagerhallen – Foto 1" decoding="async"></button>
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-02.jpg" aria-label="Foto 2"><img src="/assets/lot-2/-assets-references-freilingen-bauhof-freilingen-bauhof-02.jpg" alt="Freilingen Bauhof – Lagerhallen – Stahlhalle – Foto 2" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-03.jpg" aria-label="Foto 3"><img src="/assets/lot-3/-assets-references-freilingen-bauhof-freilingen-bauhof-03.jpg" alt="Freilingen Bauhof – Lagerhallen – Lichtfirst – Foto 3" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-04.jpg" aria-label="Foto 4"><img src="/assets/lot-2/-assets-references-freilingen-bauhof-freilingen-bauhof-04.jpg" alt="Freilingen Bauhof – Lagerhallen – PIR Sandwichplatten – Foto 4" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-05.jpg" aria-label="Foto 5"><img src="/assets/lot-3/-assets-references-freilingen-bauhof-freilingen-bauhof-05.jpg" alt="Freilingen Bauhof – Lagerhallen – Foto 5" loading="lazy" decoding="async"></button>
+          <button type="button" data-full="/assets/references/freilingen-bauhof/freilingen-bauhof-06.jpg" aria-label="Foto 6"><img src="/assets/lot-3/-assets-references-freilingen-bauhof-freilingen-bauhof-06.jpg" alt="Freilingen Bauhof – Lagerhallen – Foto 6" loading="lazy" decoding="async"></button>
+        </div>
+      </div>
+    </section>
+
+
+    <nav class="rd-nav" aria-label="Referenzen">
+      <div class="wrap">
+        <a class="rd-pn prev" href="/reference/paul-weynand/"><img src="/wp-content/uploads/2023/05/DSC06583-scaled.jpg" alt="" loading="lazy"><span><small>← Vorheriges Projekt</small><strong>Paul Weynand</strong></span></a>
+        <a class="rd-all" href="/referenzen/">Alle Referenzen</a>
+        <a class="rd-pn next" href="/reference/kudomo/"><span><small>Nächstes Projekt →</small><strong>Kudomo</strong></span><img src="/assets/references/kudomo/kudomo-01.jpg" alt="" loading="lazy"></a>
+      </div>
+    </nav>
+
+    <section class="cta">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="section-kicker">Ein ähnliches Projekt?</p>
+          <h2>Sie planen eine Halle wie diese?</h2>
+          <p>Erzählen Sie uns von Ihrem Vorhaben – wir melden uns bei Ihnen.</p>
+        </div>
+        <a class="btn btn-green reveal" href="/kontakt/">Projekt anfragen</a>
+      </div>
+    </section>
+
+  
+    <!-- CARTE DES RÉFÉRENCES -->
+    <section class="rmap" aria-label="Unsere Projekte auf der Karte">
+      <div class="wrap">
+        <div class="rmap-head">
+          <div><p class="section-kicker">Wo wir bauen</p><h2 class="section-title">Unsere Projekte auf der Karte</h2><p class="rmap-text">Mehr als 80 Hallen in Luxemburg, Belgien und Deutschland. Klicken Sie auf einen grünen Punkt, um die vollständige Referenz zu sehen.</p></div>
+          <ul class="rmap-legend"><li><i class="l-ref"></i>Referenzen ansehen</li><li><i class="l-oth"></i>Weitere Projekte</li></ul>
+        </div>
+        <form class="ref-filters rmap-filters" onsubmit="return false" data-one="Referenz" data-many="Referenzen"><label class="ref-select"><span>Tragwerk</span><select data-mfilter="structure"><option value="">Alle</option><option value="bois">Holz</option><option value="metal">Stahl</option><option value="beton">Beton</option></select></label><label class="ref-select"><span>Dach</span><select data-mfilter="toiture"><option value="">Alle</option><option value="plate">Flachdach</option><option value="1-pente">Pultdach</option><option value="2-pentes">Satteldach</option></select></label><label class="ref-select"><span>Fassade</span><select data-mfilter="facade"><option value="">Alle</option><option value="bois">Holz</option><option value="beton">Beton</option><option value="sandwich">Sandwichpaneele</option></select></label><button class="ref-reset" type="button" hidden>Filter zurücksetzen</button><p class="ref-count rmap-count" aria-live="polite"></p></form>
+        <p class="rmap-none" hidden>Keine Referenz entspricht dieser Auswahl.</p>
+      </div>
+      <div class="rmap-box" id="rmap"><div class="rmap-canvas"></div><div class="rmap-tools"><button class="rmap-reset" type="button">Gesamtansicht</button><button class="rmap-fs" type="button" aria-pressed="false" data-open="Karte vergrößern" data-close="Karte verkleinern" aria-label="Karte vergrößern" title="Karte vergrößern"><svg class="i-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><svg class="i-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg></button></div></div>
+      <script type="application/json" id="rmap-data">{"refs": [{"lat": 50.6543, "lng": 6.8204, "name": "Rupperath", "href": "/reference/rupperath/", "img": "/assets/lot-3/-assets-references-rupperath-rupperath-01.jpg", "meta": "Euskirchen · 2024", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.6325, "lng": 6.9492, "name": "Rheindesign", "href": "/reference/rheindesign/", "img": "/assets/lot-3/-assets-references-rheindesign-rheindesign-01.jpg", "meta": "Rheinbach · 2024", "structure": "bois", "toiture": "plate", "facade": "sandwich beton"}, {"lat": 50.4096, "lng": 6.5535, "name": "Gewerbehalle Hütter", "href": "/reference/gewerbehalle-hutter/", "img": "/assets/lot-3/-assets-references-gewerbehalle-hutter-gewerbehalle-hutter-01.jpg", "meta": "Dahlem · 2025", "structure": "bois", "toiture": "2-pentes", "facade": "bois sandwich"}, {"lat": 50.412, "lng": 6.715, "name": "Freilingen Bauhof", "href": "/reference/freilingen-bauhof/", "img": "/assets/lot-2/-assets-references-freilingen-bauhof-freilingen-bauhof-01.jpg", "meta": "Blankenheim · 2026", "structure": "metal", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.3024, "lng": 6.343, "name": "Eichten Werkzeugmaschinen", "href": "/reference/eichten-werkzeugmaschinen/", "img": "/assets/lot-1/-assets-references-eichten-werkzeugmaschinen-eichten-werkzeugmaschinen-01.jpg", "meta": "Auw bei Prüm · 2025", "structure": "metal", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.4368, "lng": 6.6507, "name": "DRK Blankenheim", "href": "/reference/drk-blankenheim/", "img": "/assets/lot-2/-assets-references-drk-blankenheim-drk-blankenheim-02.jpg", "meta": "Blankenheim · 2023", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.5462, "lng": 6.7602, "name": "DRK Bad Münstereifel", "href": "/reference/drk-bad-munstereifel/", "img": "/assets/lot-2/-assets-references-drk-bad-munstereifel-drk-bad-munstereifel-01.jpg", "meta": "Bad Münstereifel · 2024", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.3338, "lng": 6.5198, "name": "Backes Unterstellhalle", "href": "/reference/backes-unterstellhalle/", "img": "/assets/lot-1/-assets-references-backes-unterstellhalle-backes-unterstellhalle-01.jpg", "meta": "Auw bei Prüm · 2021", "structure": "bois metal", "toiture": "1-pente", "facade": "sandwich"}, {"lat": 50.6373, "lng": 6.0128, "name": "Sebastian Post", "href": "/reference/sebastian-post/", "img": "/assets/lot-2/-assets-references-sebastian-post-sebastian-post-01.jpg", "meta": "Eupen · 2023", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.6798, "lng": 6.0835, "name": "Ossemann GartenBau", "href": "/reference/ossemann-gartenbau/", "img": "/assets/lot-2/-assets-references-ossemann-gartenbau-ossemann-gartenbau-01.jpg", "meta": "Raeren · 2025", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich beton"}, {"lat": 50.6818, "lng": 6.0912, "name": "EnergieBau", "href": "/reference/energiebau/", "img": "/assets/lot-3/-assets-references-energiebau-energiebau-01.jpg", "meta": "Raeren · 2023", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.6528, "lng": 6.1872, "name": "Kudomo", "href": "/reference/kudomo/", "img": "/assets/lot-2/-assets-references-kudomo-kudomo-01.jpg", "meta": "Roetgen · 2026", "structure": "bois", "toiture": "plate 2-pentes", "facade": "bois sandwich"}, {"lat": 50.61763, "lng": 5.83317, "name": "Delka Extension", "href": "/reference/delka-extension/", "img": "/assets/lot-1/-assets-references-delka-extension-delka-extension-01.jpg", "meta": "Verviers · 2024", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.6356, "lng": 6.0418, "name": "Dany Braun", "href": "/reference/dany-braun/", "img": "/assets/lot-2/-assets-references-dany-braun-dany-braun-01.jpg", "meta": "Kettenis · 2025", "structure": "bois", "toiture": "plate", "facade": "bois sandwich"}, {"lat": 50.6542, "lng": 6.1831, "name": "CFM Schiller", "href": "/reference/cfm-schiller/", "img": "/assets/lot-3/-assets-references-cfm-schiller-cfm-schiller-02.jpg", "meta": "Roetgen · 2025", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 53.5761, "lng": 9.73022, "name": "Handwerker Höfe", "href": "/reference/handwerker-hofe/", "img": "/assets/lot-3/2023-05-EP03449-022.jpg", "meta": "Wedel · 2019", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.21258, "lng": 5.88288, "name": "Kockelmann", "href": "/reference/kockelmann-lubricants/", "img": "/assets/lot-2/2023-05-DSC06857-scaled.jpg", "meta": "Courtil · 2018", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.33771, "lng": 6.08482, "name": "Belwood", "href": "/reference/belwood/", "img": "/assets/lot-2/2023-05-holzhalle-belwood-hilger-bau-luxemburg4-scaled.jpg", "meta": "Kaiserbaracke · 2020", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.29193, "lng": 6.08809, "name": "New Laser", "href": "/reference/new-laser/", "img": "/assets/lot-1/2023-05-DSC06618-1-scaled.jpg", "meta": "St. Vith · 2019", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.28935, "lng": 6.0869, "name": "LifeLive", "href": "/reference/lifelive/", "img": "/assets/lot-2/2023-05-DSC06660-scaled.jpg", "meta": "St. Vith · 2018", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.33, "lng": 6.05, "name": "Reithalle", "href": "/reference/reithalle/", "img": "/assets/lot-2/2023-05-DSC06763-scaled.jpg", "meta": "Recht · 2018", "structure": "bois", "toiture": "2-pentes", "facade": "bois"}, {"lat": 50.2597, "lng": 6.0678, "name": "Crombach", "href": "/reference/crombach/", "img": "/assets/lot-2/2023-05-DSC06805-scaled.jpg", "meta": "Crombach · 2018", "structure": "bois", "toiture": "2-pentes", "facade": "beton"}, {"lat": 50.46208, "lng": 6.20866, "name": "Paul Weynand", "href": "/reference/paul-weynand/", "img": "/assets/lot-1/2023-05-DSC06583-scaled.jpg", "meta": "Elsenborn · 2018", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.29026, "lng": 6.08777, "name": "K-Therm", "href": "/reference/k-therm/", "img": "/assets/lot-3/2023-08-k-term-hallenbau-scaled.jpg", "meta": "St. Vith · 2020", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 49.56842, "lng": 5.93726, "name": "Plastipak LuxPET", "href": "/reference/plastipak-luxpet-ag/", "img": "/assets/lot-3/2023-10-06-1.jpg", "meta": "Bascharage · 2022", "structure": "metal", "toiture": "plate", "facade": "sandwich beton"}, {"lat": 49.90521, "lng": 6.11696, "name": "CFL Flebour", "href": "/reference/cfl-flebour/", "img": "/assets/lot-1/2023-10-02-2.jpg", "meta": "Flebour · 2020", "structure": "metal", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.16349, "lng": 6.06464, "name": "Volkaert Peter", "href": "/reference/volkaert-peter/", "img": "/assets/lot-1/2023-10-04-3.jpg", "meta": "Burg-Reuland · 2023", "structure": "bois", "toiture": "2-pentes", "facade": "bois"}, {"lat": 50.67977, "lng": 6.09008, "name": "Eupen Metal", "href": "/reference/eupen-metal/", "img": "/assets/lot-3/2024-04-21.jpg", "meta": "Raeren · 2023", "structure": "bois", "toiture": "2-pentes", "facade": "beton"}, {"lat": 50.68107, "lng": 6.08968, "name": "E-Technik", "href": "/reference/e-technik/", "img": "/assets/lot-1/2024-04-Hall_E-Technik07.jpg", "meta": "Raeren · 2022", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.64193, "lng": 6.6942, "name": "KFZ Meuser", "href": "/reference/kfz-meuser/", "img": "/assets/lot-1/2024-04-Hall-KFZ-MEUSER-01.jpg", "meta": "Mechernich · 2019", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 50.61763, "lng": 5.83317, "name": "Delka", "href": "/reference/delka/", "img": "/assets/lot-1/2024-04-Hall_Delka11.jpg", "meta": "Verviers · 2019", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.6416, "lng": 6.69407, "name": "Effen & Werner", "href": "/reference/effen-werner-busunternehmen/", "img": "/assets/lot-2/2024-04-Hall-Effen-Werner-00.jpg", "meta": "Mechernich · 2023", "structure": "metal", "toiture": "2-pentes", "facade": "beton"}, {"lat": 50.549, "lng": 6.5756, "name": "Linden Chemie", "href": "/reference/linden-chemie-produktionshalle/", "img": "/assets/lot-1/2024-04-Hall-Linde-Chemie-06.jpg", "meta": "Kall · 2021", "structure": "metal", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.54994, "lng": 6.5771, "name": "Linden Chemie", "href": "/reference/linden-chemie-lagerhalle/", "img": "/assets/lot-2/2024-04-Hall-Linde-Chemie-12-1.jpg", "meta": "Kall · 2022", "structure": "bois", "toiture": "plate", "facade": "sandwich"}, {"lat": 50.5512, "lng": 6.57824, "name": "Maschinenverleih", "href": "/reference/maschinenverleih-eifel/", "img": "/assets/lot-3/2024-04-Hall-Lutterbach_Maschinenverleih-Eifel-11.jpg", "meta": "Kall · 2019", "structure": "bois", "toiture": "1-pente", "facade": "sandwich"}, {"lat": 50.62015, "lng": 6.6494, "name": "Wurthmann", "href": "/reference/holger-wurthmann-grosstierpraxis/", "img": "/assets/lot-3/2024-04-Hall-Wurthmann-Praxis-02.jpg", "meta": "Mechernich · 2020", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}, {"lat": 51.1665, "lng": 6.90315, "name": "SmartUP", "href": "/reference/smartup-hilden/", "img": "/assets/lot-2/2024-05-01.jpg", "meta": "Hilden · 2022", "structure": "bois", "toiture": "2-pentes", "facade": "sandwich"}], "others": [[50.3396, 6.0287, "Gebrüder Lenges"], [50.1822, 8.201, "Lionsstar GmbH"], [50.0101, 6.0924, "Elektro Born & Meyer SARL"], [50.995, 5.9282, "Rombey"], [50.2312, 6.0812, "Neissen Autoservice"], [49.8996, 6.0903, "CFL Michelau"], [49.732, 9.279, "SmartUP Bürgstadt"], [50.0392, 5.9877, "Felten Frères et Fils S.àr.l."], [50.2798, 6.037, "Schreinerei Geiben"], [50.4084, 6.5543, "Fahrzeughandel"], [50.2903, 6.0878, "PCF s.a."], [50.4231, 6.1925, "Mertes Energie PGmbH"], [47.9885, 9.7728, "SmartUP Biberach"], [49.5954, 6.1088, "LuxAmbulance"], [50.9956, 5.925, "TP3 Planungsgesellschaft mbH"], [50.2832, 6.0981, "Autobus Blaise"], [50.3729, 6.5035, "THG Bau GmbH"], [53.8234, 10.5055, "Lagerpark Stefan Gerth"], [50.5589, 6.4959, "Pappenfabrik Nierfeld Josef Piront GmbH & Co. KG"], [50.4565, 6.3928, "Arenbergisches Forstamt"], [50.6473, 6.8067, "Kona Kaffeerösterei"], [50.6443, 6.7975, "Fliesen und Naturstein Hamm"], [50.4927, 6.4732, "HOLTEC GmbH & Co. KG"], [50.2917, 6.668, "Lagerhalle Hillesheim"], [50.2378, 6.6699, "MAN Truck & Bus Service Gerolstein"], [50.1797, 6.2224, "Emdesa"], [50.3102, 11.8762, "SmartUP Hof"], [52.5088, 9.4805, "SmartUP Neustadt"], [49.7857, 6.0616, "Schmitgen Reckinger Lagerhalle"], [50.6053, 5.7172, "Hydrotools Esxtension"], [49.327, 8.5356, "Altenberger Produktionshalle"], [50.7763, 8.5853, "SmartUP Gladenbach"], [48.5827, 8.7609, "SmartUP Jettingen"], [50.7506, 6.7758, "Lagerhalle Wahl & Vogelsang"], [50.8753, 6.4792, "Vision Holz"], [50.6203, 5.9994, "Van Cauteren Pferdestall"], [49.5081, 6.102, "Maecolux & Questa"], [50.6157, 6.6544, "X-Lighting Veranstaltungstechnik GmbH"], [50.6418, 6.0195, "Orthopädie Burtscheidt"], [50.8756, 6.4792, "Vontz Andreas  Gewerbehalle"], [50.6414, 6.0079, "Eupen Pneus"], [50.1162, 6.0362, "J-Reiff Schafstall"], [50.7193, 5.9866, "Steffens  Lagerhalle"]], "hq": [50.12753, 6.01084], "center": [50.35, 6.25], "see": "Zur Referenz", "hqName": "HALLCON Firmensitz", "route": "Route planen", "current": "/reference/freilingen-bauhof/"}</script>
+    </section>
+
+  </main>
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Freilingen Bauhof">
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="">
+    <button type="button" class="lb-close" aria-label="Schließen">×</button>
+    <button type="button" class="lb-prev" aria-label="Vorheriges">‹</button>
+    <button type="button" class="lb-next" aria-label="Nächstes">›</button>
+    <p class="lb-count"></p>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="ft-top">
+        <div class="ft-brand"><img src="/assets/logo/hallcon-logo-light-header.png" alt="HALLCON"><p>Projektieren. Planen. Bauen. Hallen nach Maß in Luxemburg, Belgien und Deutschland.</p></div>
+        <div class="ft-col"><h3>Kontakt</h3><ul class="ft-contact"><li><a href="tel:+35227408888"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.57 3.6a1 1 0 0 1-.25 1z"/></svg>+352 27 40 88 88</a></li><li><a href="mailto:info@hall-con.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg>info@hall-con.com</a></li><li><a href="https://www.google.com/maps/search/?api=1&amp;query=Op+Stackem+5,+9952+Drinklange,+Luxembourg" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span>Z.A.E.R. Op Stackem 5<br>L-9952 Drinklange</span></a></li></ul></div>
+        <div class="ft-col"><h3>Navigation</h3><ul class="ft-nav"><li><a href="/referenzen/">Referenzen</a></li><li><a href="/videos/">Videos</a></li><li><a href="/uber-uns/">Über uns</a></li><li><a href="/kontakt/">Kontakt</a></li></ul></div>
+        <div class="ft-col"><h3>Folgen Sie uns</h3><div class="ft-social"><a href="https://www.facebook.com/Hallconsarl" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.93.26-1.56 1.6-1.56h1.7V4.1a23 23 0 0 0-2.5-.13c-2.47 0-4.16 1.5-4.16 4.27v2.4H7.3v3.2h2.84V22z"/></svg></a><a href="https://www.instagram.com/hallcon_sarl/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 8c-.06-1.3-.35-2.45-1.3-3.4S18.5 3.36 17.2 3.3C15.9 3.2 8.1 3.2 6.8 3.3c-1.3.06-2.45.35-3.4 1.3S2.16 6.7 2.1 8c-.08 1.3-.08 9.1 0 10.4.06 1.3.35 2.45 1.3 3.4s2.1 1.24 3.4 1.3c1.3.08 9.1.08 10.4 0 1.3-.06 2.45-.35 3.4-1.3s1.24-2.1 1.3-3.4c.08-1.3.08-9.1 0-10.4zM19.9 19.6a3.3 3.3 0 0 1-1.85 1.85c-1.28.5-4.32.39-5.73.39s-4.46.11-5.73-.39a3.3 3.3 0 0 1-1.85-1.85c-.5-1.28-.39-4.32-.39-5.73s-.11-4.46.39-5.73A3.3 3.3 0 0 1 6.6 6.3c1.28-.5 4.32-.39 5.73-.39s4.46-.11 5.73.39a3.3 3.3 0 0 1 1.85 1.85c.5 1.28.39 4.32.39 5.73s.11 4.46-.39 5.73z" transform="translate(-.3 -1.6)"/></svg></a></div></div>
+      </div>
+      <div class="ft-bottom">
+        <span>© <span id="year"></span> HALLCON</span>
+        <div class="footer-links"><a href="/impressum/">Impressum</a><a href="/datenschutzerklarung/">Datenschutz</a><a href="/kontakt/">Kontakt</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /* En-tête : devient blanc au défilement */
+    (function () {
+      const header = document.getElementById("site-header");
+      const sub = document.body.classList.contains("sub-page");
+      const onScroll = () => header.classList.toggle("is-solid", sub || window.scrollY > 60);
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+
+      /* Menu mobile */
+      const burger = document.getElementById("burger");
+      burger.addEventListener("click", () => {
+        const open = header.classList.toggle("menu-open");
+        burger.setAttribute("aria-expanded", String(open));
+        burger.setAttribute("aria-label", open ? "Schließen" : "Menü");
+      });
+    })();
+
+    /* Vidéo : version légère sur mobile, pause si « réduire les animations » */
+    (function () {
+      const video = document.getElementById("hero-video");
+      const toggle = document.getElementById("video-toggle");
+      if (!video || !toggle) return;
+      const small = window.matchMedia("(max-width: 800px)").matches;
+      const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const saveData = navigator.connection && navigator.connection.saveData;
+
+      if (reduce || saveData) {
+        toggle.hidden = true;
+        return;
+      }
+
+      video.src = small ? "/assets/hero/hallcon-hero-mobile.mp4" : "/assets/hero/hallcon-hero.mp4";
+      const play = video.play();
+      if (play && play.catch) play.catch(() => {});
+
+      toggle.addEventListener("click", () => {
+        if (video.paused) { video.play(); toggle.textContent = "❚❚"; toggle.setAttribute("aria-label", "Pause"); }
+        else { video.pause(); toggle.textContent = "▶"; toggle.setAttribute("aria-label", "Play"); }
+      });
+    })();
+
+    /* Apparition des blocs au défilement */
+    (function () {
+      const items = document.querySelectorAll(".reveal");
+      if (!("IntersectionObserver" in window)) { items.forEach(el => el.classList.add("is-in")); return; }
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add("is-in"); io.unobserve(e.target); } });
+      }, { threshold: .15 });
+      items.forEach(el => io.observe(el));
+    })();
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+  <script>
+    /* Galerie : agrandissement des photos */
+    (function () {
+      const btns = Array.from(document.querySelectorAll(".rd-gallery button"));
+      const lb = document.getElementById("lb");
+      if (!btns.length || !lb) return;
+      const img = lb.querySelector("img"), count = lb.querySelector(".lb-count");
+      let i = 0, last = null;
+      const show = n => { i = (n + btns.length) % btns.length; const s = btns[i].querySelector("img"); img.src = btns[i].dataset.full || s.src; img.alt = s.alt; count.textContent = (i + 1) + " / " + btns.length; };
+      const open = n => { last = document.activeElement; show(n); lb.classList.add("is-open"); document.body.style.overflow = "hidden"; lb.querySelector(".lb-close").focus(); };
+      const close = () => { lb.classList.remove("is-open"); document.body.style.overflow = ""; if (last) last.focus(); };
+      btns.forEach((b, n) => b.addEventListener("click", () => open(n)));
+      lb.querySelector(".lb-close").addEventListener("click", close);
+      lb.querySelector(".lb-prev").addEventListener("click", () => show(i - 1));
+      lb.querySelector(".lb-next").addEventListener("click", () => show(i + 1));
+      lb.addEventListener("click", e => { if (e.target === lb) close(); });
+      document.addEventListener("keydown", e => {
+        if (!lb.classList.contains("is-open")) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft") show(i - 1);
+        if (e.key === "ArrowRight") show(i + 1);
+      });
+      let x0 = null;
+      lb.addEventListener("touchstart", e => { x0 = e.touches[0].clientX; }, { passive: true });
+      lb.addEventListener("touchend", e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(i + (dx < 0 ? 1 : -1)); x0 = null; });
+    })();
+  </script>
+
+  <script>
+    /* Carte des références : chargée à l’approche (Leaflet + OpenStreetMap) */
+    (function () {
+      const box = document.getElementById("rmap");
+      if (!box) return;
+      const D = JSON.parse(document.getElementById("rmap-data").textContent);
+      const base = "/wp-content/themes/hallcon/static/leaflet/";
+      let started = false, MAP = null, markers = [], others = null;
+      const form = document.querySelector(".rmap-filters");
+      const msel = form ? Array.from(form.querySelectorAll("select")) : [];
+      const listSel = Array.from(document.querySelectorAll("#ref-filters select"));
+      const countEl = document.querySelector(".rmap-count"), noneEl = document.querySelector(".rmap-none"), resetEl = form ? form.querySelector(".ref-reset") : null;
+      function active() { const a = {}; msel.forEach(x => { x.classList.toggle("is-set", !!x.value); if (x.value) a[x.dataset.mfilter] = x.value; }); return a; }
+      function applyFilters(fit) {
+        const a = active(), keys = Object.keys(a);
+        let n = 0;
+        D.refs.forEach((r, i) => {
+          const ok = keys.every(k => (r[k] || "").split(" ").includes(a[k]));
+          if (ok) n++;
+          if (markers[i]) { if (ok && !MAP.hasLayer(markers[i])) markers[i].addTo(MAP); if (!ok && MAP.hasLayer(markers[i])) MAP.removeLayer(markers[i]); }
+        });
+        if (others) { if (keys.length && MAP.hasLayer(others)) MAP.removeLayer(others); if (!keys.length && !MAP.hasLayer(others)) others.addTo(MAP); }
+        if (countEl) countEl.textContent = n + " " + (n > 1 ? form.dataset.many : form.dataset.one);
+        if (noneEl) noneEl.hidden = n > 0;
+        if (resetEl) resetEl.hidden = !keys.length;
+        if (MAP && fit) {
+          MAP.closePopup();
+          const shown = markers.filter(m => MAP.hasLayer(m));
+          if (keys.length && shown.length) MAP.fitBounds(L.featureGroup(shown).getBounds().pad(0.25), { maxZoom: 10 });
+          else if (!keys.length) MAP.setView(D.center, window.innerWidth < 700 ? 7 : 8);
+        }
+      }
+      /* synchronisation avec les filtres de la page Références */
+      msel.forEach(x => x.addEventListener("change", () => {
+        listSel.forEach(l => { if (l.dataset.filter === x.dataset.mfilter && l.value !== x.value) { l.value = x.value; l.dispatchEvent(new Event("change")); } });
+        applyFilters(true);
+      }));
+      listSel.forEach(l => l.addEventListener("change", () => {
+        msel.forEach(x => { if (x.dataset.mfilter === l.dataset.filter) x.value = l.value; });
+        applyFilters(true);
+      }));
+      const listReset = document.getElementById("ref-reset");
+      if (listReset) listReset.addEventListener("click", () => { msel.forEach(x => x.value = ""); applyFilters(true); });
+      if (resetEl) resetEl.addEventListener("click", () => {
+        msel.forEach(x => x.value = "");
+        listSel.forEach(l => { if (l.value) { l.value = ""; l.dispatchEvent(new Event("change")); } });
+        applyFilters(true);
+      });
+      applyFilters(false);
+      function start() {
+        if (started) return; started = true;
+        const css = document.createElement("link"); css.rel = "stylesheet"; css.href = base + "leaflet.css"; document.head.appendChild(css);
+        const js = document.createElement("script"); js.src = base + "leaflet.js"; js.onload = build; document.body.appendChild(js);
+      }
+      function esc(s) { return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+      function build() {
+        const map = L.map(box.querySelector(".rmap-canvas"), { scrollWheelZoom: false, zoomControl: true }); MAP = map;
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          maxZoom: 19,
+          attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+        }).addTo(map);
+        others = L.layerGroup().addTo(map);
+        D.others.forEach(o => {
+          L.circleMarker([o[0], o[1]], { radius: 6, color: "#ffffff", weight: 1.5, fillColor: "#161816", fillOpacity: 1 })
+            .addTo(others).bindPopup('<div class="rpop rpop-txt"><div><strong>' + esc(o[2]) + '</strong></div></div>');
+        });
+        let current = null;
+        D.refs.forEach(r => {
+          const cur = D.current && D.current === r.href;
+          const icon = L.divIcon({ className: "", html: '<div class="rpin' + (cur ? " is-current" : "") + '"></div>', iconSize: [22, 22], iconAnchor: [11, 11], popupAnchor: [0, -12] });
+          const m = L.marker([r.lat, r.lng], { icon: icon, zIndexOffset: cur ? 1000 : 500, title: r.name }).addTo(map)
+            .bindPopup('<div class="rpop"><a href="' + r.href + '" style="all:unset;cursor:pointer;display:block"><img src="' + r.img + '" alt=""></a><div><small>' + esc(r.meta) + '</small><strong>' + esc(r.name) + '</strong><a href="' + r.href + '">' + esc(D.see) + ' →</a></div></div>');
+          if (cur) current = m;
+          markers.push(m);
+        });
+        const home = () => {
+          if (current) { map.setView(current.getLatLng(), 9); current.openPopup(); }
+          else map.setView(D.center, window.innerWidth < 700 ? 7 : 8);
+        };
+        home();
+        if (Object.keys(active()).length) applyFilters(true);
+        if (box.classList.contains("is-full")) { map.invalidateSize(); map.scrollWheelZoom.enable(); }
+        box.querySelector(".rmap-reset").addEventListener("click", () => { map.closePopup(); const sh = markers.filter(m => map.hasLayer(m)); if (Object.keys(active()).length && sh.length) map.fitBounds(L.featureGroup(sh).getBounds().pad(0.25), { maxZoom: 10 }); else map.setView(D.center, window.innerWidth < 700 ? 7 : 8); });
+        /* molette activée seulement après un clic sur la carte */
+        map.on("click", () => map.scrollWheelZoom.enable());
+        map.on("mouseout", () => { if (!box.classList.contains("is-full")) map.scrollWheelZoom.disable(); });
+      }
+      /* plein écran : agrandir / réduire */
+      const fsBtn = box.querySelector(".rmap-fs");
+      function setFull(on) {
+        box.classList.toggle("is-full", on);
+        document.body.classList.toggle("rmap-locked", on);
+        fsBtn.setAttribute("aria-pressed", on ? "true" : "false");
+        const lab = on ? fsBtn.dataset.close : fsBtn.dataset.open;
+        fsBtn.setAttribute("aria-label", lab); fsBtn.title = lab;
+        start();
+        if (MAP) setTimeout(() => { MAP.invalidateSize(); if (on) MAP.scrollWheelZoom.enable(); else MAP.scrollWheelZoom.disable(); }, 60);
+      }
+      fsBtn.addEventListener("click", () => setFull(!box.classList.contains("is-full")));
+      document.addEventListener("keydown", e => { if (e.key === "Escape" && box.classList.contains("is-full")) setFull(false); });
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver(e => { if (e[0].isIntersecting) { start(); io.disconnect(); } }, { rootMargin: "400px" });
+        io.observe(box);
+      } else start();
+    })();
+  </script>
+</body>
+</html>
