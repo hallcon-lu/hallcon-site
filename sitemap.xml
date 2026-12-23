@@ -309,6 +309,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/plastipak-luxpet-ag/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/en/reference/rheindesign/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rheindesign/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/en/reference/riding-arena/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/reithalle/"/>
@@ -693,6 +701,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/plastipak-luxpet-ag/"/>
   </url>
   <url>
+    <loc>https://hall-con.com/fr/reference/rheindesign/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rheindesign/"/>
+  </url>
+  <url>
     <loc>https://hall-con.com/fr/reference/sebastian-post/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/sebastian-post/"/>
@@ -1039,6 +1055,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/manege/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/riding-arena/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/reithalle/"/>
+  </url>
+  <url>
+    <loc>https://hall-con.com/reference/rheindesign/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hall-con.com/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hall-con.com/fr/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hall-con.com/en/reference/rheindesign/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hall-con.com/reference/rheindesign/"/>
   </url>
   <url>
     <loc>https://hall-con.com/reference/sebastian-post/</loc>
